@@ -1,7 +1,7 @@
 Field has two meanings:
 
 1. It refers to an academic discipline: 'the field of art', the field of anthropology'.
-2. It refers to the site that any anthropologist choses to study. A field, in this sense, is a place. A place can be online or offline, or both (mixed reality).
+2. It refers to the site that any anthropologist choses to study. A [[field]], in the ethnographic sense, is a place. A place can be online or offline, or both (mixed reality).
 
 ***
 

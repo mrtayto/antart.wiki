@@ -3,10 +3,16 @@ Field has two meanings:
 1. It refers to an academic discipline: 'the field of art', the field of anthropology'.
 2. It refers to the site that any anthropologist choses to study. A field, in this sense, is a place. A place can be online or offline, or both (mixed reality).
 
-'Today anthropologists conduct [fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork). in settings that are as unexotic as television stations in city centres, magistrate’s courts in small towns, corporate boardrooms, and church congregations in middle-class suburbs.' (Monaghan et al. 2000)
+***
 
-'The randomness of ethnographic serendipity is compensated for by the length of time a good ethnographer spends in the field; eventually, one hopes, one will accidentally encounter most social phenomena of significance.' (Monaghan et. al. 2000)
+> Today anthropologists conduct [fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork). in settings that are as unexotic as television stations in city centres, magistrate’s courts in small towns, corporate boardrooms, and church congregations in middle-class suburbs. (Monaghan et al. 2000)
 
+----
+
+> The randomness of ethnographic serendipity is compensated for by the length of time a good ethnographer spends in the field; eventually, one hopes, one will accidentally encounter most social phenomena of significance. (Monaghan et. al. 2000)
+
+
+***
 
 
 Bibliography:

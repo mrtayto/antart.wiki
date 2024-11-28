@@ -1,4 +1,4 @@
-[[Fieldnote]] Devices are any tools you use to make [[fieldnotes]] while on-site.
+[[Fieldnote]] Devices are any tools you use to make [[fieldnote]]s while on-site.
 
 📓 The key fieldnote device is a pencil and paper. This enables you to take [[fieldnote]]s in writing and by drawing.
 

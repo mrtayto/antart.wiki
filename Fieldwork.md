@@ -1,6 +1,6 @@
 **What is Fieldwork?**
 
-> '... fieldwork is an important component of qualitative work as the researchers becomes immersed in the culture being studied.' (Holloway et al., 2010). (Fusch et. al. 2017: 924)
+> '... fieldwork is an important component of qualitative work as the researcher becomes immersed in the culture being studied.' (Holloway et al., 2010). (Fusch et. al. 2017: 924)
 
 **Extended Period in the Field**
 

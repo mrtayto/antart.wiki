@@ -8,7 +8,7 @@
 
 ***
 
-> 'Often called – not altogether accurately – ‘participant observation’, [ethnography](https://github.com/mrtayto/antart/wiki/Ethnography) is based on the apparently simple idea that in order to understand what people are up to, it is best to observe them by interacting with them intimately and over an extended period. That is why anthropologists have tended traditionally to spend long periods – sometimes years at a stretch – living in the communities they study, sharing the lives of the people to as great an extent as they can. It is this approach that has defined our discipline and distinguished it from other social sciences.' (Monaghan et. al. 2000)
+> 'Often called – not altogether accurately – ‘participant observation’, [ethnography](https://github.com/mrtayto/antart/wiki/Ethnography) is based on the apparently simple idea that in order to understand what people are up to, it is best to [observe](https://github.com/mrtayto/antart/wiki/Observation) them by interacting with them intimately and over an extended period. That is why anthropologists have tended traditionally to spend long periods – sometimes years at a stretch – living in the communities they study, sharing the lives of the people to as great an extent as they can. It is this approach that has defined our discipline and distinguished it from other social sciences.' (Monaghan et. al. 2000)
 
 ***
 

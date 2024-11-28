@@ -1,4 +1,4 @@
-> 'To develop a distinctively anthropological theory of art it is insufficient to 'borrow' existing art theory and apply it to a new object; one must develop a new variant of existing anthropological theory, and apply it to art.'  {Gell, 1998 #6055: 3}
+> 'To develop a distinctively anthropological theory of art it is insufficient to 'borrow' existing art theory and apply it to a new object; one must develop a new variant of existing anthropological theory, and apply it to art.'  {Gell, 1998: 3}
 
 ***
 

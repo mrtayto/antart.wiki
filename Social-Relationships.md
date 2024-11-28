@@ -4,4 +4,4 @@
 
 > 'the premise that anthropological theories are 'recognizable' initially, as theories about social relationships, and not anything else.' {Gell, 1998: 5}
 
-Gell, A. (1998). Art and Agency An Anthropological Theory. (https://github.com/mrtayto/antart/wiki/Gell%2C-A.-%281998%29.-Art-and-Agency-An-Anthropological-Theory.) Oxford University Press, Incorporated, 1998. ProQuest Ebook Central, http://ebookcentral.proquest.com/lib/ed/detail.action?docID=5746790.
+Gell, A. (1998). Art and Agency An Anthropological Theory. Oxford University Press, Incorporated, 1998. ProQuest Ebook Central, http://ebookcentral.proquest.com/lib/ed/detail.action?docID=5746790.

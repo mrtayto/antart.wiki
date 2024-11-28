@@ -1,0 +1,3 @@
+> 'In his essay ‘The artist as ethnographer?’ Foster (1995) develops a strong critique of what he calls the quasi-anthropological paradigm in contemporary art. He argues that there has been a series of misrecognitions between art and anthropology, since both sides have not only displayed envy of the other’s enterprises, but also ignorance of how methods, paradigms and traditions were established within each [[field]].' (Rutten, et al. 2013: 462)
+
+Kris Rutten, An van. Dienderen & Ronald Soetaert (2013) Revisiting the ethnographic turn in contemporary art, Critical Arts, 27:5, 459-473, DOI: https://doi.org/10.1080/02560046.2013.855513

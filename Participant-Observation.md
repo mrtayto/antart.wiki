@@ -1,0 +1,3 @@
+> 'At its heart the process of doing ethnography really is participant observation. By living among the people of the community as they themselves live, the ethnographer stands the best chance of becoming established.' (Monaghan et al. 2000)
+
+Monaghan, John, and Peter Just. 2000. ‘A Dispute in Donggo: Fieldwork and Ethnography’. In Social and Cultural Anthropology. United Kingdom: Oxford University Press. https://doi.org/10.1093/actrade/9780192853462.003.0002.

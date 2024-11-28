@@ -1,6 +1,6 @@
 [[Fieldnote]] Devices are any tools you use to make [[fieldnote]]s while on-site.
 
-📓 The key fieldnote device is a pencil and paper. This enables you to take [[fieldnote]]s in writing and by drawing.
+📓 The key [[fieldnote]] device is a pencil and paper. This enables you to take [[fieldnote]]s in writing and by drawing.
 
 Visual Devices are lens-based. They would include: still-image cameras, video cameras, mobile cameras (apps in your smartphone).
 

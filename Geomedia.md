@@ -1,8 +1,8 @@
-Examples of Geomedia:
+**Examples of Geomedia:**
 
-Smartphone Ethnography
+[Smartphone Ethnography](https://github.com/mrtayto/antart/wiki/Smartphone-Ethnography)
 
-Key Reading:
+**Key Reading:**
 
 Lapenta, Francesco. 2011. “Geomedia: On Location-Based Media, the Changing Status of Collective Image Production and the Emergence of Social Navigation Systems.” Visual Studies 26 (1): 14–24. doi:10.1080/1472586X.2011.548485.
 

@@ -1,0 +1,3 @@
+> 'The term charrette, meaning cart in French, and its prominence in design education is rooted in the L’Ecole des Beau Arts where students’ projects were collected and placed in a cart en route to final review (Sanoff, 2000). In today’s studios, the term charrette is associated with developing a creative design solution, often in an intensive participatory or group format, within a shortened period ranging from one day to two weeks.'
+
+– Jason B. Walker and Michael W. Seymour Utilizing the Design Charrette for Teaching Sustainability.

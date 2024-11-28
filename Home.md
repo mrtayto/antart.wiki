@@ -1,0 +1,1 @@
+Glossary of Key Terms for Art Anthropology

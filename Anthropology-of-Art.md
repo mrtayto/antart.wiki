@@ -11,3 +11,9 @@
 
 Gell, A. (1998). Art and Agency An Anthropological Theory. Oxford University Press, Incorporated, 1998. ProQuest Ebook Central, [http://ebookcentral.proquest.com/lib/ed/detail.action?docID=5746790](http://ebookcentral.proquest.com/lib/ed/detail.action?docID=5746790).
 
+
+***
+
+Extended Bibliography:
+
+[https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=49829742000002466](https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=49829742000002466)

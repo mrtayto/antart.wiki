@@ -1,0 +1,3 @@
+> 'Disciplinary boundaries in the academy have become more rigid as each arena defines itself against others, and in this process new attempts towards interdisciplinarity and collaboration appear to naturalise and reify borders. Rather than trying to transgress, expand, or explode the boundaries, we need to reconsider why we keep them at all. Interdisciplinary conversations have frequently meant an adoption of one idea, technique, method, or theory as part of another.' (Takaragawa and Halloran 2017: 129)
+
+Stephanie Takaragawa & Lia Halloran (2017) Exploring the Links of Contemporary Art and Anthropology: Archiving Epistemologies, Critical Arts, 31:2, 127-139, DOI: 10.1080/02560046.2017.1357132

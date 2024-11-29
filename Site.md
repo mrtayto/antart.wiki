@@ -10,7 +10,9 @@ According most anthropologists, works of art have a host - a culture, or co-cons
 
 Site-specific art is a genre of contemporary art that is created specifically for a particular location or host. If removed from its host, it is no longer a work of art.
 
-The specificity of site extends to contemporary art destined for the gallery or museum. Galleries and museums are consider to be sites. See: Scholte, 2021.
+The specificity of site extends to contemporary art destined for the gallery or museum. Galleries and museums are consider to be sites. 
+
+> 'More than with installation art at large, with site-specific installations (changes in) the physical surrounding and the representational space of the museum determine the form and content of the artwork’s meaning and social space of the visitor’s experience. These functions – identified by Lefebvre as social space and representational space – are susceptible to the contingency of the site, which may or may not be fully incorporated into the artwork’s spatial design from the beginning.' (Scholte, 2021: 96).
    
 While contemporary art is not always explicitly made to be site- specific (in the generic sense), premodern European art was almost always site-specific:
 
@@ -31,6 +33,6 @@ N55. LAND https://www.n55.dk/MANUALS/LAND
 
 Renshaw, Amanda, ed. Art & Place : Site-Specific Art of the Americas. London: Phaidon Press Ltd, 2013.
 
-Scholte, Tatja. “Site-Specific Installation Art in Historical Perspective.” In The Perpetuation of Site-Specific Installation Artworks in Museums, 41-. The Netherlands: Amsterdam University Press, 2021. https://doi.org/10.2307/j.ctv25wxbgr.5.
+Scholte, Tatja. “A Conceptual Model for the Analysis of Site-Specific Installations.” In The Perpetuation of Site-Specific Installation Artworks in Museums: Staging Contemporary Art, 75–114. Amsterdam University Press, 2022. https://doi.org/10.2307/j.ctv25wxbgr.6.
 
 Smithers, Tamara. Michelangelo in the New Millennium : Conversations about Artistic Practice, Patronage and Christianity, BRILL, 2016. ProQuest Ebook Central, http://ebookcentral.proquest.com/lib/ed/detail.action?docID=4419762

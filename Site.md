@@ -14,7 +14,7 @@ In art, site-specificity is often associated with post-minimalist art (1960s-). 
 
 Site-specific art, thus, is an genre of art that is created specifically for a particular location or host. If removed from its host, it is no longer a work of art. The specificity of site extends to art destined for the gallery or museum. Galleries and museums are consider to be sites:
 
-> 'More than with installation art at large, with site-specific installations (changes in) the physical surrounding and the representational space of the museum determine the form and content of the artwork’s meaning and social space of the visitor’s experience. These functions – identified by Lefebvre as social space and representational space – are susceptible to the contingency of the site, which may or may not be fully incorporated into the artwork’s spatial design from the beginning.' [(Scholte, 2022: 96)](ary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d]()
+> 'More than with installation art at large, with site-specific installations (changes in) the physical surrounding and the representational space of the museum determine the form and content of the artwork’s meaning and social space of the visitor’s experience. These functions – identified by Lefebvre as social space and representational space – are susceptible to the contingency of the site, which may or may not be fully incorporated into the artwork’s spatial design from the beginning.' (Scholte, 2022: 96) [Scholte, 2022: 96](https://openresearchlibrary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d)
 
 Resource List:
 
@@ -32,7 +32,5 @@ N55. LAND https://www.n55.dk/MANUALS/LAND
 Renshaw, Amanda, ed. Art & Place : Site-Specific Art of the Americas. London: Phaidon Press Ltd, 2013.
 
 Scholte, Tatja. “A Conceptual Model for the Analysis of Site-Specific Installations.” In The Perpetuation of Site-Specific Installation Artworks in Museums: Staging Contemporary Art, 75–114. Amsterdam University Press, 2022. [https://openresearchlibrary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d](https://openresearchlibrary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d)
-
-
 
 Smithers, Tamara. Michelangelo in the New Millennium : Conversations about Artistic Practice, Patronage and Christianity, BRILL, 2016. ProQuest Ebook Central, http://ebookcentral.proquest.com/lib/ed/detail.action?docID=4419762

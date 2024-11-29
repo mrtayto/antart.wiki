@@ -1,1 +1,1 @@
-Glossary of Terms
+Navigate using 'pages' (above)

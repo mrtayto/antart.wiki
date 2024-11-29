@@ -1,5 +1,7 @@
 Geomedia: Augmented Reality GPS-locating mobile apps that are artistic projects with anthropological leaning. They combine [Fieldnote Device](https://github.com/mrtayto/antart/wiki/Fieldnote-Devices) and [[Fieldwork]] into one application.
 
+Geomedia can enable the creation of the [field as a designed object](https://github.com/mrtayto/antart/wiki/Field-as-designed-object). 
+
 **Examples of Geomedia:**
 
 [Smartphone Ethnography](https://github.com/mrtayto/antart/wiki/Smartphone-Ethnography)

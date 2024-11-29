@@ -4,7 +4,7 @@ Fig. Cairn from N55 LAND
 
 A site is the location, or host, of a work of art.
 
-According most anthropologists, works of art have a host - a culture in which they function as a system of action.
+According most anthropologists, works of art have a host - a culture in which they function as a [https://github.com/mrtayto/antart/wiki/Art-as-a-system-of-action](system of action).
 
 Site-specific art is a genre of contemporary art that is created specifically for a particular location or host. If removed from its host, it is no longer a work of art.
 

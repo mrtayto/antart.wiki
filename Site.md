@@ -1,4 +1,14 @@
+A site is the location, or host, of a work of art.
 
+All works of art have a host - a culture in which they function as art.
+
+Site-specific art is a genre of contemporary art that is created specifically for a particular location or host. If removed from its host, it is no longer a work of art.
+
+Site is to art what [[field]] is to ethnography. 
+
+Resource List:
+
+[https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=53099009280002466](https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=53099009280002466)
 
 References:
 

@@ -1,6 +1,6 @@
 ![Cairn from N55 LAND](https://www.n55.dk/MANUALS/LAND/landvarde2.jpg)
 
-Fig. Cairn from [https://www.n55.dk/MANUALS/LAND/](N55 LAND)
+Fig. Cairn from N55 LAND 
 
 A site is the location, or host, of a work of art.
 
@@ -20,5 +20,7 @@ Canclini, N. G. 2014. Art Beyond Itself: Anthropology for a Society Without a St
 University Press.
 
 Coles, A., ed. 2000. Site-Specificity: The Ethnographic Turn. London: Black Dog.
+
+N55. LAND https://www.n55.dk/MANUALS/LAND
 
 Renshaw, Amanda, ed. Art & Place : Site-Specific Art of the Americas. London: Phaidon Press Ltd, 2013.

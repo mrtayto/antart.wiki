@@ -3,6 +3,8 @@ that black box called the collective; we live by it, on it, and in it. It so hap
 
 Serres, Michel. The Parasite. Translated by Lawrence R. Schehr. 1st University of Minnesota Press ed. Minneapolis ; University of Minnesota Press, 2007.
 
+***
+
 > 'One of the most compelling of the featured interventions into everyday life is Michael Rakowitz's paraSITE, a work that pro vides new ways for rethinking [[site]], in terms both practical and poetic. In fact, paraSITE might be seen to play upon, even to cri tique, recent notions of site as "functional," multiply located, or nomadic in nature, by contrasting these conditions with a very literal reading of "sitelessness" as the state of being homeless. Rakowitz's paraSITES are temporary shelters made of temporary materials like plastic bags and packing tape that attach to the exterior ventilation ducts of urban buildings, and that the artist builds to the specifications of the homeless people with whom he consults and collaborates. Here Rakowitz can be seen as engaging in the de Certeauian action of poaching upon territory that belongs to others?those who de Certeau describes as occupying the place of the "proper" (read property). These paraSITES appear as bodily organs, wormy creatures, podlike growths that might proliferate.' (Dawsey et al. 2005: 130)
 
 Dawsey, Jill, Ken Ehrlich, and Brandon LaBelle. “The Site-Specificity of Everyday Life.” Art Journal (New York. 1960) 64, no. 3 (2005): 129-. https://doi.org/10.2307/20068408.

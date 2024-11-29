@@ -10,6 +10,8 @@ Site-specific art is a genre of contemporary art that is created specifically fo
 
 Site is to art what [[field]] is to ethnography. 
 
+> 'We teach our students today that Renaissance art is site-specific. Paintings and statues were made with a specific location in mind. Site-specificity helps to distinguish pre-modern from modern art. Most narratives about the modernization of art tell the story of art— usually painting— as gradually getting rid of restrictions of site and purpose. There is no consensus about when exactly art assumed a modern sense of freedom from site. Some authors believe that it happened in the early sixteenth century, in the wake of the Reformation, when German and Flemish artists stopped making altarpieces.' (Smithers 2016:25)
+
 Resource List:
 
 [https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=53099009280002466](https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=53099009280002466)
@@ -24,3 +26,5 @@ Coles, A., ed. 2000. Site-Specificity: The Ethnographic Turn. London: Black Dog.
 N55. LAND https://www.n55.dk/MANUALS/LAND
 
 Renshaw, Amanda, ed. Art & Place : Site-Specific Art of the Americas. London: Phaidon Press Ltd, 2013.
+
+Smithers, Tamara. Michelangelo in the New Millennium : Conversations about Artistic Practice, Patronage and Christianity, BRILL, 2016. ProQuest Ebook Central, http://ebookcentral.proquest.com/lib/ed/detail.action?docID=4419762

@@ -16,7 +16,7 @@ However, not  all contemporary art has since been explicitly made to be site- sp
 
 > 'We teach our students today that Renaissance art is site-specific. Paintings and statues were made with a specific location in mind. Site-specificity helps to distinguish pre-modern from modern art. Most narratives about the modernization of art tell the story of art — usually painting — as gradually getting rid of restrictions of site and purpose. There is no consensus about when exactly art assumed a modern sense of freedom from site. Some authors believe that it happened in the early sixteenth century, in the wake of the Reformation, when German and Flemish artists stopped making altarpieces.' (Smithers 2016:25)
 
-Site-specific art, thus, is an genre of art that is created specifically for a particular location or host. Site-specificity is not an approach unique to post-'60s art, but to art per se. If removed from its host, site-specific work might no longer be a work of art. 
+Site-specific art, thus, is an genre of art that is created specifically for a particular location or host. Site-specificity is not an approach unique to post-'60s art, but to art per se. If removed from its host, site-specific work might no longer be a work of art. But, according to the theory of art as a [system of action](https://github.com/mrtayto/antart/wiki/system-of-action), this might be true of all works of art.
 
 The specificity of site extends to art destined for the gallery or museum. Galleries and museums are consider to be sites:
 

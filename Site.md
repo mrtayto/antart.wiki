@@ -10,6 +10,8 @@ According most anthropologists, works of art have a host - a culture, or co-cons
 
 Site-specific art is a genre of contemporary art that is created specifically for a particular location or host. If removed from its host, it is no longer a work of art.
 
+Sensisitivity to site extends to contemporary art destined for the gallery or museum. Galleries and museums are sites. See: Scholte, 2021.
+   
 While contemporary art is not always explicitly made to be site- specific (in the generic sense), premodern European art was almost always site-specific:
 
 > 'We teach our students today that Renaissance art is site-specific. Paintings and statues were made with a specific location in mind. Site-specificity helps to distinguish pre-modern from modern art. Most narratives about the modernization of art tell the story of art — usually painting — as gradually getting rid of restrictions of site and purpose. There is no consensus about when exactly art assumed a modern sense of freedom from site. Some authors believe that it happened in the early sixteenth century, in the wake of the Reformation, when German and Flemish artists stopped making altarpieces.' (Smithers 2016:25)
@@ -28,5 +30,7 @@ Coles, A., ed. 2000. Site-Specificity: The Ethnographic Turn. London: Black Dog.
 N55. LAND https://www.n55.dk/MANUALS/LAND
 
 Renshaw, Amanda, ed. Art & Place : Site-Specific Art of the Americas. London: Phaidon Press Ltd, 2013.
+
+Scholte, Tatja. “Site-Specific Installation Art in Historical Perspective.” In The Perpetuation of Site-Specific Installation Artworks in Museums, 41-. The Netherlands: Amsterdam University Press, 2021. https://doi.org/10.2307/j.ctv25wxbgr.5.
 
 Smithers, Tamara. Michelangelo in the New Millennium : Conversations about Artistic Practice, Patronage and Christianity, BRILL, 2016. ProQuest Ebook Central, http://ebookcentral.proquest.com/lib/ed/detail.action?docID=4419762

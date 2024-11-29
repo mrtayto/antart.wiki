@@ -31,6 +31,6 @@ N55. LAND https://www.n55.dk/MANUALS/LAND
 
 Renshaw, Amanda, ed. Art & Place : Site-Specific Art of the Americas. London: Phaidon Press Ltd, 2013.
 
-Scholte, Tatja. “A Conceptual Model for the Analysis of Site-Specific Installations.” In The Perpetuation of Site-Specific Installation Artworks in Museums: Staging Contemporary Art, 75–114. Amsterdam University Press, 2022. [https://openresearchlibrary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d](https://openresearchlibrary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d)
+Scholte, Tatja. “A Conceptual Model for the Analysis of Site-Specific Installations.” In The Perpetuation of Site-Specific Installation Artworks in Museums: Staging Contemporary Art, 75–114. Amsterdam University Press, 2022. [https://openresearchlibrary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d](https://openresearchlibrary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d) Creative Commons Attribution-NonCommercial-NoDerivs (CC BY-NC-ND)
 
 Smithers, Tamara. Michelangelo in the New Millennium : Conversations about Artistic Practice, Patronage and Christianity, BRILL, 2016. ProQuest Ebook Central, http://ebookcentral.proquest.com/lib/ed/detail.action?docID=4419762

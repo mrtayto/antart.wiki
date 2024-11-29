@@ -10,7 +10,7 @@ According most anthropologists, works of art have a host - a culture, or co-cons
 
 Site-specific art is a genre of contemporary art that is created specifically for a particular location or host. If removed from its host, it is no longer a work of art.
 
-Sensisitivity to site extends to contemporary art destined for the gallery or museum. Galleries and museums are sites. See: Scholte, 2021.
+The specificity of site extends to contemporary art destined for the gallery or museum. Galleries and museums are consider to be sites. See: Scholte, 2021.
    
 While contemporary art is not always explicitly made to be site- specific (in the generic sense), premodern European art was almost always site-specific:
 

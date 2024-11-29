@@ -4,6 +4,8 @@ Geomedia can enable the creation of the [field as a designed object](https://git
 
 **Examples of Geomedia:**
 
+[https://www.randonautica.com/](https://www.randonautica.com/)
+
 [Smartphone Ethnography](https://github.com/mrtayto/antart/wiki/Smartphone-Ethnography)
 
 **Key Reading:**

@@ -22,6 +22,8 @@ The specificity of site extends to art destined for the gallery or museum. Galle
 
 > 'More than with installation art at large, with site-specific installations (changes in) the physical surrounding and the representational space of the museum determine the form and content of the artwork’s meaning and social space of the visitor’s experience. These functions – identified by Lefebvre as social space and representational space – are susceptible to the contingency of the site, which may or may not be fully incorporated into the artwork’s spatial design from the beginning.' ([Scholte, 2022: 96](https://openresearchlibrary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d))
 
+To understand how works of art relate to their site, it's important to engage with parasite theory, in particular The [[Parasite]] by Michel Serres (1980).
+
 Resource List:
 
 [https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=53099009280002466](https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=53099009280002466)

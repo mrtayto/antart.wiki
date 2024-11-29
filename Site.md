@@ -33,8 +33,7 @@ University Press.
 
 Coles, A., ed. 2000. Site-Specificity: The Ethnographic Turn. London: Black Dog.
 
-Demos, T. J. “Rethinking Site-Specificity.” Art Journal. New York: College Art Association, 2003. https://doi.org/10.2307/3558510.
-
+Demos, T. J. “Rethinking Site-Specificity.” Art Journal. New York: College Art Association, 2003. https://doi.org/10.2307/3558510. [https://www-jstor-org.eux.idm.oclc.org/stable/pdf/3558510](https://www-jstor-org.eux.idm.oclc.org/stable/pdf/3558510)
 N55. LAND https://www.n55.dk/MANUALS/LAND
 
 Renshaw, Amanda, ed. Art & Place : Site-Specific Art of the Americas. London: Phaidon Press Ltd, 2013.

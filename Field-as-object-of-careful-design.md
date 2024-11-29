@@ -4,3 +4,4 @@ observation. An example of this is a series of ethnographic projects based on th
 acknowledge the laborious construction, both theoretical and practical, involved in the process of establishing relationships (Amit 2000).
 There is something beyond this: the field appears literally to be an object of careful design that gathers together those who would be
 part of the project.'
+

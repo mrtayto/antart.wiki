@@ -34,28 +34,35 @@ Tips for Writing Fieldnotes
     Focus on the Research Problem: Keep research questions in mind and note relevant observations.
     Record Insights and Thoughts: Alongside observations, note any insights or questions you have.
 
-Example Structure:
+Example Structure of a quick fieldnote: 
 
-    Heading:
-        Date: Feb 4, 2025
-        Time: 10:00 AM
-        Location: ///laying.calls.cried Edinburgh Airport
+   Heading:
+
+       Date: Feb 4, 2025
+
+       Time: 10:00 AM
+
+       Location: ///laying.calls.cried Edinburgh Airport
 
 A Descriptive Note:
+
 "The concourse is active. About 50 people are coming and going through the doors. There are a few groups travelling together."
 
 A Sensory Impression:
+
 "The smell of coffee from inside the airport is strong. The ground is wet and appears to be icing up."
 
 A Personal Reflection:
-"I feel how transient it is here. Everyone seems to be moving through."
+
+"I feel how transient it is here. Everyone seems to be moving through.
 
 Some Dialogue and Interaction:
+
 "A woman in a red puffer coat tells her friend, 'I'm here every week. It's like a second home.'"
 
 Some Context and Background:
-"The concourse sits between the Airport and the Tram stop. The space is filled with huge sculpture letters spelling EDINBURGH."
 
+"The concourse sits between the Airport and the Tram stop. The space is filled with huge sculpture letters spelling EDINBURGH."
 ***
 
 Resource List for Fieldnotes: https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=52990760060002466

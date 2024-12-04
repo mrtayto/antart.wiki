@@ -8,25 +8,25 @@ Writing ethnographic fieldnotes is an important part of research, they help you 
 
 **Main Components of Fieldnotes**
 
-    Date, Time, and Place:
-        Start with the date, time, and location. This helps you remember when and where you made your observations. Your location will, of course, be your 3x3m what3words.com [[site]].
+Date, Time, and Place:
+Start with the date, time, and location. This helps you remember when and where you made your observations. Your location will, of course, be your 3x3m what3words.com [[site]].
 
-    Descriptive Details:
-        Write specific facts about what happens, who is there, and the environment. If people are present, describe them and their actions. You can also draw in a descriptive way if you want to.
+Descriptive Details:
+Write specific facts about what happens, who is there, and the environment. If people are present, describe them and their actions. You can also draw in a descriptive way if you want to.
 
-    Sensory Impressions:
-        Include what you see, hear, smell, touch, and taste. These details make your observations richer.
+Sensory Impressions:
+Include what you see, hear, smell, touch, and taste. These details make your observations richer.
 
-    Personal Reflections:
-        Add your thoughts and feelings about what you see. Reflect on any insights you gain.
+Personal Reflections:
+Add your thoughts and feelings about what you see. Reflect on any insights you gain.
 
-    Dialogue and Interaction:
-        Capture conversations accurately. Use direct quotes or summarise important points.
+Dialogue and Interaction:
+Capture conversations accurately. Use direct quotes or summarise important points.
 
-    Context and Background:
-        Provide information about the setting and people. This helps explain your observations better.
+Context and Background:
+Provide information about the setting and people. This helps explain your observations better.
 
-Tips for Writing Fieldnotes
+**Tips for Writing Fieldnotes**
 
     Be Accurate: Practice to improve accuracy. You only get one chance to observe a moment, so capture details well.
     Be Organized: Use headings and subheadings to keep notes structured.
@@ -34,7 +34,7 @@ Tips for Writing Fieldnotes
     Focus on the Research Problem: Keep research questions in mind and note relevant observations.
     Record Insights and Thoughts: Alongside observations, note any insights or questions you have.
 
-Example Structure of a quick fieldnote: 
+**Example Structure of a quick fieldnote: **
 
    Heading:
 
@@ -64,6 +64,12 @@ Some Context and Background:
 
 "The concourse sits between the Airport and the Tram stop. The space is filled with huge sculpture letters spelling EDINBURGH."
 ***
+
+This is a _**very**_ basic fieldnote but it captures something of a moment spent in the field (this site ///laying.calls.cried)
+
+The more you write fieldnotes, the better you will get at it. 
+
+Writing fieldnotes is something of an artform. There are a number of studies of famous anthropologist's fieldnotebooks that will give you an insight into how subtile and effective a method it can be. (See: below) Michael Taussig's _I Swear I Saw This : Drawings in Fieldwork Notebooks, Namely My Own _is recommended reading in this respect.
 
 Resource List for Fieldnotes: https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=52990760060002466
 

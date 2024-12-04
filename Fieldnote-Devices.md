@@ -4,7 +4,7 @@
 
 Visual Devices are lens-based. They would include: still-image cameras, video cameras, mobile cameras (apps in your smartphone).
 
-Audio Devices are... audio-based. They would include specialist voice recorders (bookable via ECA Bookit), and the recording apps in. your smartphone.
+Audio Devices are... audio-based. They would include specialist voice recorders (bookable via ECA Bookit), and the recording apps in your smartphone. All audio devices are useful for capturing audio notes and interviews, which can later be transcribed using software such as [MacWhisper](https://uoe.sharepoint.com/sites/MACATFoundations/SitePages/Additional-Tools.aspx#macwhisper-audio-transcription) and encoded (using [NVivo](https://uoe.sharepoint.com/sites/MACATFoundations/SitePages/Additional-Tools.aspx#nvivo)).
 
 [[Geomedia]] use GPS and often work with AR (augmented reality) overlays. They would include specialist apps for your smartphone.
 
@@ -15,6 +15,20 @@ Audio Devices are... audio-based. They would include specialist voice recorders 
 Today, since most people carry smartphones, you have an array of Fieldnote Devices at your disposal.
 
 This means you can combine traditional writing and drawing with A/V and [[Geomedia]].
+
+A fieldnote device typically refers to tools used for recording observations, notes, and data in the field. These can include:
+
+    Notebooks and Journals: Traditional paper notebooks, such as those from the Field Notes brand, are popular for their portability and durability. They are designed to be simple and functional, making them ideal for jotting down quick notes, sketches, and observations1
+    2
+    .
+
+    Digital Devices: Tablets, smartphones, and specialized digital notepads can also serve as fieldnote devices. These allow for more advanced features like voice recording, photo capture, and digital organization of notes.
+
+
+
+    Apps and Software: There are various apps designed for fieldwork that can be installed on smartphones and tablets. These apps often include features for note-taking, GPS tagging, and data collection.
+
+Fieldnote devices are essential tools for researchers, journalists, scientists, and anyone who needs to document information on the go.
 
 References:
 

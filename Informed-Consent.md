@@ -24,3 +24,6 @@ Specific: Consent must be obtained for specific purposes, and participants shoul
 Unambiguous: Consent must be given through a clear affirmative action, such as signing a consent form or ticking a box.
 
 These requirements are outlined in Article 4(11) and Recital 32 of GDPR. By adhering to these principles, you ensure that your research complies with GDPR and respects the rights and privacy of your participants.
+
+See also: University Data Protection Policy regarding the collecting or storing of personal data.
+[https://www.ed.ac.uk/data-protection/data-protection-policy](https://www.ed.ac.uk/data-protection/data-protection-policy)

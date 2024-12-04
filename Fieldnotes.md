@@ -2,43 +2,61 @@
 
 ***
 
+**How to Write Ethnographic Fieldnotes**
+
+Writing ethnographic fieldnotes is an important part of research, they help you remember what you see and experience. 
+
+**Main Components of Fieldnotes**
+
+    Date, Time, and Place:
+        Start with the date, time, and location. This helps you remember when and where you made your observations. Your location will, of course, be your 3x3m what3words.com [[site]].
+
+    Descriptive Details:
+        Write specific facts about what happens, who is there, and the environment. If people are present, describe them and their actions. You can also draw in a descriptive way if you want to.
+
+    Sensory Impressions:
+        Include what you see, hear, smell, touch, and taste. These details make your observations richer.
+
+    Personal Reflections:
+        Add your thoughts and feelings about what you see. Reflect on any insights you gain.
+
+    Dialogue and Interaction:
+        Capture conversations accurately. Use direct quotes or summarise important points.
+
+    Context and Background:
+        Provide information about the setting and people. This helps explain your observations better.
+
+Tips for Writing Fieldnotes
+
+    Be Accurate: Practice to improve accuracy. You only get one chance to observe a moment, so capture details well.
+    Be Organized: Use headings and subheadings to keep notes structured.
+    Be Descriptive: Use vivid language to describe actions and settings.
+    Focus on the Research Problem: Keep research questions in mind and note relevant observations.
+    Record Insights and Thoughts: Alongside observations, note any insights or questions you have.
+
+Example Structure:
+
+    Heading:
+        Date: Feb 4, 2025
+        Time: 10:00 AM
+        Location: ///laying.calls.cried Edinburgh Airport
+
+A Descriptive Note:
+"The concourse is active. About 50 people are coming and going through the doors. There are a few groups travelling together."
+
+A Sensory Impression:
+"The smell of coffee from inside the airport is strong. The ground is wet and appears to be icing up."
+
+A Personal Reflection:
+"I feel how transient it is here. Everyone seems to be moving through."
+
+Some Dialogue and Interaction:
+"A woman in a red puffer coat tells her friend, 'I'm here every week. It's like a second home.'"
+
+Some Context and Background:
+"The concourse sits between the Airport and the Tram stop. The space is filled with huge sculpture letters spelling EDINBURGH."
+
 Resource List for Fieldnotes: https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=52990760060002466
-
-**What are sensitive data?**
-
-Your fieldnotes are sensitive data.
-
-We use 'sensitive data' as a catch-all term to refer to:
-
-- research data containing personal identifying information, 'personal data' and special categories data as defined in UK and European data protection legislation;
-- commercially sensitive data, including data generated or used under a restrictive commercial research funding agreement;
-- data relating to species of plants or animals where the release of data may adversely affect rare or endangered species;
-- data likely to harm an individual or community or have a significant negative public impact if released.
-
-You may be collecting data that does not fit in any of these categories. It is your responsibility to understand and comply with the law and use your judgement when deciding the potential risk in releasing your research data."
-
-https://library.ed.ac.uk/research-support/research-data-service/during/sensitive-data
-
-GDPR Law requires that you safeguard sensitive data.
-
-Please read: https://library.ed.ac.uk/research-support/research-data-service/during/sensitive-data for information on GDPR Law.
-
-Since fieldnotes are sensitive data, you must ensure that you safeguard them.
-
-This means that all digital data must be kept in your password protected [MS OneDrive](https://information-services.ed.ac.uk/computing/comms-and-collab/office365/onedrive-for-business).
-
-If you create data on your smartphone:
-
-    your smartphone must be password locked
-    the apps which store your fieldnote data should, ideally, also be 2-factor ID locked
-    you should never share any of the data in public (e.g. online)
-    keep all of your fieldnote data in your MS OneDrive.
-
-As part of your ethical review, you must create have a research data storage plan that outlines:
-
-    how you will protect your fieldnote data
-    how your fieldnote data will be used in your Atelier Project
-    how your fieldnote data will be destroyed once you have used it in your Atelier Project
 
 **References:**
 

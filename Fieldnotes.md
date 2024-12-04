@@ -4,7 +4,7 @@
 
 Resource List for Fieldnotes: https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=52990760060002466
 
-**"What are sensitive data?**
+**What are sensitive data?**
 
 Your fieldnotes are sensitive data.
 

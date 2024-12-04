@@ -12,7 +12,7 @@ To ensure your fieldwork design is GDPR compliant, consider the following steps:
 
 **Identify Personal Data**: Determine what constitutes personal data in your fieldwork. This includes names, contact information, photos, and any other data that can identify individuals.
 
-**[Informed Consent](https://github.com/mrtayto/antart/wiki/Informed-Consent)**: Obtain clear, informed consent from participants. They should understand the purpose of the research, how their data will be used, and their rights under GDPR.
+**[Informed Consent](https://github.com/mrtayto/antart/wiki/Informed-Consent)**: Obtain clear, [informed consent](https://github.com/mrtayto/antart/wiki/Informed-Consent) from participants. They should understand the purpose of the research, how their data will be used, and their rights under GDPR.
 
 **Data Minimisation**: Collect only the data (fieldnotes) necessary for your research. Avoid collecting excessive or irrelevant personal data.
 

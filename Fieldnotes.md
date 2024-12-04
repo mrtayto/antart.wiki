@@ -19,5 +19,3 @@ Sanjek, Roger. 1990. ‘The Secret Life of Fieldnotes’. In Fieldnotes - the Ma
 Sharman, Russell Leigh. 2007. ‘Style Matters: Ethnography as Method and Genre’. _Anthropology and Humanism_ 32 (2): 117–29. https://doi.org/10.1525/ahu.2007.32.2.117.
 
 Taussig, Michael. 2011. _I Swear I Saw This : Drawings in Fieldwork Notebooks, Namely My Own_. Chicago: University of Chicago Press.
-
-

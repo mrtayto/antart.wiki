@@ -56,6 +56,8 @@ Some Dialogue and Interaction:
 Some Context and Background:
 "The concourse sits between the Airport and the Tram stop. The space is filled with huge sculpture letters spelling EDINBURGH."
 
+***
+
 Resource List for Fieldnotes: https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=52990760060002466
 
 **References:**

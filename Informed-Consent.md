@@ -3,7 +3,8 @@
 Obtaining informed consent from participants in your research is essential in any research involving human subjects. This ensures that participants fully understand the purpose, procedures, potential risks, and benefits of your work, respecting their autonomy and privacy. 
 
 This is a key requirement in your Research Ethics review.
-When Informed Consent is Required
+
+**When Informed Consent is Required**
 
 You will need to gain informed consent if your research project involves any of the following activities with human subjects:
 

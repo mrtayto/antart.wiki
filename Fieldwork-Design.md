@@ -2,15 +2,15 @@
 
 Monaghan, John, and Peter Just. 2000. ‘A Dispute in Donggo: Fieldwork and Ethnography’. In Social and Cultural Anthropology. United Kingdom: Oxford University Press. https://doi.org/10.1093/actrade/9780192853462.003.0002.
 
-**Fieldwork design** refers to the planning and structuring of research activities conducted in real-world environments, typically outside of the univeristy campus. 
+**[fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork) design** refers to the planning and structuring of research activities conducted in real-world environments, typically outside of the univeristy campus. 
 
 It involves deciding on the methodologies, locations, participants, data collection techniques, and how the data will be analysed and reported.
 
-To ensure your fieldwork design is GDPR compliant, consider the following steps:
+To ensure your [fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork) design is GDPR compliant, consider the following steps:
 
-**Understand GDPR Principles**: Familiarize yourself with key GDPR principles, such as data minimization, purpose limitation, and data protection by design and default.
+**Understand GDPR Principles**: Familiarise yourself with key GDPR principles, such as data minimisation, purpose limitation, and data protection by design.
 
-**Identify Personal Data**: Determine what constitutes personal data in your fieldwork. This includes names, contact information, photos, and any other data that can identify individuals.
+**Identify Personal Data**: Determine what constitutes personal data in your [fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork). This includes names, contact information, photos, and any other data that can identify individuals.
 
 **[Informed Consent](https://github.com/mrtayto/antart/wiki/Informed-Consent)**: Obtain clear, [informed consent](https://github.com/mrtayto/antart/wiki/Informed-Consent) from participants. They should understand the purpose of the research, how their data will be used, and their rights under GDPR.
 
@@ -22,4 +22,4 @@ To ensure your fieldwork design is GDPR compliant, consider the following steps:
 
 **Documentation and Record-Keeping**: Maintain detailed records of your data processing activities, including the purposes, categories of data, and security measures in place. You may wish to use NVivo for this purpose.
 
-By incorporating these practices into your fieldwork design, you can enhance compliance with GDPR while protecting participants' privacy rights.
+By incorporating these practices into your [fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork) design, you can enhance compliance with GDPR while protecting participants' privacy rights.

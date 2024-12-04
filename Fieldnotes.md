@@ -25,14 +25,14 @@ Please read: https://library.ed.ac.uk/research-support/research-data-service/dur
 
 Since fieldnotes are sensitive data, you must ensure that you safeguard them.
 
-This means that all digital data must be kept in your password protected MS One Drive.
+This means that all digital data must be kept in your password protected [MS OneDrive.](https://information-services.ed.ac.uk/computing/comms-and-collab/office365/onedrive-for-business).
 
 If you create data on your smartphone:
 
     your smartphone must be password locked
     the apps which store your fieldnote data should, ideally, also be 2-factor ID locked
     you should never share any of the data in public (e.g. online)
-    keep all of your fieldnote data in your MS One Drive
+    keep all of your fieldnote data in your MS OneDrive.
 
 As part of your ethical review, you must create have a research data storage plan that outlines:
 

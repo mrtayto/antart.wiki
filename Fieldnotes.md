@@ -25,7 +25,7 @@ Please read: https://library.ed.ac.uk/research-support/research-data-service/dur
 
 Since fieldnotes are sensitive data, you must ensure that you safeguard them.
 
-This means that all digital data must be kept in your password protected [MS OneDrive.](https://information-services.ed.ac.uk/computing/comms-and-collab/office365/onedrive-for-business).
+This means that all digital data must be kept in your password protected [MS OneDrive](https://information-services.ed.ac.uk/computing/comms-and-collab/office365/onedrive-for-business).
 
 If you create data on your smartphone:
 

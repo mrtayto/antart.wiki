@@ -20,6 +20,6 @@ To ensure your [fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork) des
 
 **Data Security**: Protect personal data from unauthorised access, loss, or breach. Store your data in your MS OneDrive.
 
-**Documentation and Record-Keeping**: Maintain detailed records of your data processing activities, including the purposes, categories of data, and security measures in place. You may wish to use NVivo for this purpose.
+**Documentation and Record-Keeping**: Maintain detailed records of your data processing activities, including the purposes, categories of data, and security measures in place. You may wish to use [NVivo](https://uoe.sharepoint.com/sites/MACATFoundations/SitePages/Additional-Tools.aspx#nvivo) for this purpose.
 
 By incorporating these practices into your [fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork) design, you can enhance compliance with GDPR while protecting participants' privacy rights.

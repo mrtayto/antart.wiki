@@ -10,10 +10,10 @@ Your fieldnotes are sensitive data.
 
 We use 'sensitive data' as a catch-all term to refer to:
 
-> research data containing personal identifying information, 'personal data' and special categories data as defined in UK and European data protection legislation;
-> commercially sensitive data, including data generated or used under a restrictive commercial research funding agreement;
-> data relating to species of plants or animals where the release of data may adversely affect rare or endangered species;
-> data likely to harm an individual or community or have a significant negative public impact if released.
+- research data containing personal identifying information, 'personal data' and special categories data as defined in UK and European data protection legislation;
+- commercially sensitive data, including data generated or used under a restrictive commercial research funding agreement;
+- data relating to species of plants or animals where the release of data may adversely affect rare or endangered species;
+- data likely to harm an individual or community or have a significant negative public impact if released.
 
 You may be collecting data that does not fit in any of these categories. It is your responsibility to understand and comply with the law and use your judgement when deciding the potential risk in releasing your research data."
 

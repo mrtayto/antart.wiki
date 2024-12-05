@@ -1,5 +1,7 @@
 > 'The concept of "I am a fieldnote" or "I am the research instrument" focuses on the self in qualitative research (Pezalla, Pettigrew, & Miller-Day, 2012). Researchers bring their personal milieu and values, which demonstrates subjectivity and relationships between insider/outsider and researcher/participant, further noting that some see this as strength; others see it as a weakness.' (Draper & Swift, 2011).' (Fusch et a. 2017: 927)
 
+> 'So one of the things that we do is we do an exercise in evocation of space. How do you, how do you describe space sensuously so that the reader gets a sense of what's it like to be in that space, right? And I also say, and one of the things I say is what's important is to treat space as if it were alive, a sensuous, a sentient entity. And Keith Bathurst talks about this in Wisdom Sits in Places a lot, that each space has its own story. It has its own existence, right? Which is meaningful. And when you think about ethnography, one of the things that ethnography does more than one of its great gifts is that it gives the reader, or it should, a sense of locality. What is it like to live in this space? And in order to do that, you need to, what does this space smell like? How does it, obviously, how does it look? How does it, how does it, what does it sound like? What are the important sounds in the space? And then is, what kind of memories are embedded in the space?' (Stoller, 2023: 23mins)
+
 ***
 
 **How to Write Ethnographic Fieldnotes**
@@ -70,6 +72,10 @@ This is a _**very**_ basic fieldnote but it captures something of a moment spent
 The more you write fieldnotes, the better you will get at it. 
 
 Writing fieldnotes is something of an artform. There are a number of studies of famous anthropologist's fieldnotebooks that will give you an insight into how subtile and effective a method it can be. (See: below) Michael Taussig's _I Swear I Saw This : Drawings in Fieldwork Notebooks, Namely My Own _is recommended reading in this respect.
+
+To gain insight into how ethnographic fieldwork involves working with all of the senses, listen to: Wisdom from the Edge: Writing Ethnography in Turbulent Times With Paul Stoller, This Anthro Life, Nov. 1, 2023
+
+[https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/](https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/)
 
 Resource List for Fieldnotes: https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=52990760060002466
 

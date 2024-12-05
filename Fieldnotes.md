@@ -19,6 +19,9 @@ Write specific facts about what happens, who is there, and the environment. If p
 Sensory Impressions:
 Include what you see, hear, smell, touch, and taste. These details make your observations richer.
 
+Place and Space:
+Describe the place or an object within the space as if it is alive, 'as if it has absorbed memories—a vault of memories. Don’t describe too many details, just enough to trigger the reader’s imagination.' (Stoller: [https://cas-e.de/wp-content/uploads/2023/03/CAS-E_Workshop_Stoller_Outline-1.pdf](https://cas-e.de/wp-content/uploads/2023/03/CAS-E_Workshop_Stoller_Outline-1.pd))
+
 Personal Reflections:
 Add your thoughts and feelings about what you see. Reflect on any insights you gain.
 

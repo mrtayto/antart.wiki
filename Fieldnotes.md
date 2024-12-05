@@ -58,6 +58,7 @@ A Sensory Impression:
 "The smell of coffee from inside the airport is strong. The ground is wet and appears to be icing up."
 
 A Place, A Memory:
+
 "A rhythmic, rolling hum blended with a staccato rattling. The echo of hard rubber punctuated by the occasional clatter of seams. The trolley bag wheel has a 50 cm memory."
 
 A Personal Reflection:

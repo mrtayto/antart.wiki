@@ -78,7 +78,7 @@ This is a _**very**_ basic fieldnote but it captures something of a moment spent
 
 The more you write fieldnotes, the better you will get at it. 
 
-Writing fieldnotes is something of an artform. There are a number of studies of famous anthropologist's fieldnotebooks that will give you an insight into how subtile and effective a method it can be. (See: below) Michael Taussig's _I Swear I Saw This : Drawings in Fieldwork Notebooks, Namely My Own _is recommended reading in this respect.
+Writing fieldnotes is something of an artform. There are a number of studies of famous anthropologist's fieldnotebooks that will give you an insight into how subtile and effective a method it can be. (See: below) Michael Taussig's _I Swear I Saw This : Drawings in Fieldwork Notebooks, Namely My Own_ is recommended reading in this respect.
 
 To gain insight into how ethnographic fieldwork involves working with all of the senses, listen to: Wisdom from the Edge: Writing Ethnography in Turbulent Times With Paul Stoller, This Anthro Life, Nov. 1, 2023
 

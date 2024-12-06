@@ -1,6 +1,6 @@
 > 'The concept of "I am a fieldnote" or "I am the research instrument" focuses on the self in qualitative research (Pezalla, Pettigrew, & Miller-Day, 2012). Researchers bring their personal milieu and values, which demonstrates subjectivity and relationships between insider/outsider and researcher/participant, further noting that some see this as strength; others see it as a weakness.' (Draper & Swift, 2011).' (Fusch et a. 2017: 927)
 
-> 'So one of the things that we do is we do an exercise in evocation of space. How do you, how do you describe space sensuously so that the reader gets a sense of what's it like to be in that space, right? And I also say, and one of the things I say is what's important is to treat space as if it were alive, a sensuous, a sentient entity. And Keith Bathurst talks about this in Wisdom Sits in Places a lot, that each space has its own story. It has its own existence, right? Which is meaningful. And when you think about ethnography, one of the things that ethnography does more than one of its great gifts is that it gives the reader, or it should, a sense of locality. What is it like to live in this space? And in order to do that, you need to, what does this space smell like? How does it, obviously, how does it look? How does it, how does it, what does it sound like? What are the important sounds in the space? And then is, what kind of memories are embedded in the space?' (Stoller, 2023: 23mins)
+> 'So one of the things that we do is we do an exercise in evocation of space. How do you, how do you describe space sensuously so that the reader gets a sense of what's it like to be in that space, right? And I also say, and one of the things I say is what's important is to treat space as if it were alive, a sensuous, a sentient entity. And Keith Bathurst talks about this in Wisdom Sits in Places a lot, that each space has its own story. It has its own existence, right? Which is meaningful. And when you think about ethnography, one of the things that ethnography does more than one of its great gifts is that it gives the reader, or it should, a sense of locality. What is it like to live in this space? And in order to do that, you need to, what does this space smell like? How does it, obviously, how does it look? How does it, how does it, what does it sound like? What are the important sounds in the space? And then is, what kind of memories are embedded in the space?' (Stoller, 2023 (b): 23mins)
 
 ***
 
@@ -100,6 +100,8 @@ Sanjek, Roger. 1990. ‘The Secret Life of Fieldnotes’. In Fieldnotes - the Ma
 
 Sharman, Russell Leigh. 2007. ‘Style Matters: Ethnography as Method and Genre’. _Anthropology and Humanism_ 32 (2): 117–29. https://doi.org/10.1525/ahu.2007.32.2.117.
 
-Stoller, Paul. “Imaging Knowledge: ARTFUL VISION IN SLOW RESEARCH.” In Wisdom from the Edge, 29–43. Ithaca, NY: Cornell University Press, 2023. https://doi.org/10.1515/9781501770883-005.
+Stoller, Paul. 2023 (a). “Imaging Knowledge: ARTFUL VISION IN SLOW RESEARCH.” In Wisdom from the Edge, 29–43. Ithaca, NY: Cornell University Press. https://doi.org/10.1515/9781501770883-005.
+
+Stoller, Paul. 2023 (b). [https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/](https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/)
 
 Taussig, Michael. 2011. _I Swear I Saw This : Drawings in Fieldwork Notebooks, Namely My Own_. Chicago: University of Chicago Press.

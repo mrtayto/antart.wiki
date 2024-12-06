@@ -8,6 +8,8 @@ Site is to art what [[field]] is to ethnography.
 
 According most anthropologists, works of art have a host - a culture, or co-constituting [[system of action]], in which they 'act'. Most social/cultural anthropologists would contest the very possiblity of art being free of site or host.
 
+### Site-specificity in Art
+
 In art, site-specificity is often associated with post-minimalist art (1960s-). 
 
 > 'Site specificity first emerged in the late 1960s as critically reactive to "one place after another," as a way to resist complicity with market forces that would reduce objects to mobile commodities floating through the idealist white cube of the gallery space.' (Demos, 2003: 98)
@@ -24,11 +26,11 @@ The specificity of site extends to art destined for the gallery or museum. Galle
 
 To understand how works of art relate to their site, it's important to engage with parasite theory, in particular The [[Parasite]] by Michel Serres (1980/2007).
 
-Resource List:
+**Resource List:**
 
 [https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=53099009280002466](https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=53099009280002466)
 
-References:
+**References:**
 
 Canclini, N. G. 2014. Art Beyond Itself: Anthropology for a Society Without a Storyline. Durham, NC: Duke
 University Press.
@@ -37,11 +39,11 @@ Coles, A., ed. 2000. Site-Specificity: The Ethnographic Turn. London: Black Dog.
 
 Demos, T. J. “Rethinking Site-Specificity.” Art Journal. New York: College Art Association, 2003. https://doi.org/10.2307/3558510. [https://www-jstor-org.eux.idm.oclc.org/stable/pdf/3558510](https://www-jstor-org.eux.idm.oclc.org/stable/pdf/3558510)
 
-N55. LAND https://www.n55.dk/MANUALS/LAND
+N55. LAND [https://www.n55.dk/MANUALS/LAND](https://www.n55.dk/MANUALS/LAND)
 
 Renshaw, Amanda, ed. Art & Place : Site-Specific Art of the Americas. London: Phaidon Press Ltd, 2013.
 
-Serres, Michel. The Parasite. Translated by Lawrence R. Schehr. 1st University of Minnesota Press ed. Minneapolis ; University of Minnesota Press, 2007.
+Serres, Michel. The Parasite. Translated by Lawrence R. Schehr. 1st University of Minnesota Press ed. Minneapolis; University of Minnesota Press, 2007.
 
 Scholte, Tatja. “A Conceptual Model for the Analysis of Site-Specific Installations.” In The Perpetuation of Site-Specific Installation Artworks in Museums: Staging Contemporary Art, 75–114. Amsterdam University Press, 2022. [https://openresearchlibrary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d](https://openresearchlibrary.org/content/f0d80d73-7903-4a6f-8b6c-a2f9f3e92b1d) Creative Commons Attribution-NonCommercial-NoDerivs (CC BY-NC-ND)
 

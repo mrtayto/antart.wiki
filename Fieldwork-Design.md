@@ -2,6 +2,8 @@
 
 Monaghan, John, and Peter Just. 2000. ‘A Dispute in Donggo: Fieldwork and Ethnography’. In Social and Cultural Anthropology. United Kingdom: Oxford University Press. https://doi.org/10.1093/actrade/9780192853462.003.0002.
 
+## What is Fieldwork Design?
+
 **[fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork) design** refers to the planning and structuring of research activities conducted in real-world environments, typically outside of the univeristy campus. 
 
 It involves deciding on the methodologies, locations, participants, data collection techniques, and how the data will be analysed and reported.

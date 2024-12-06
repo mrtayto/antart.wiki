@@ -102,6 +102,6 @@ Sharman, Russell Leigh. 2007. ‘Style Matters: Ethnography as Method and Genre�
 
 Stoller, Paul. 2023 (a). “Imaging Knowledge: ARTFUL VISION IN SLOW RESEARCH.” In Wisdom from the Edge, 29–43. Ithaca, NY: Cornell University Press. https://doi.org/10.1515/9781501770883-005.
 
-Stoller, Paul. 2023 (b). [https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/](https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/)
+Stoller, Paul. 2023 (b).  Nov. 1, 2023 Wisdom from the Edge: Writing Ethnography in Turbulent Times With Paul Stoller, This Anthro Life, [https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/](https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/)
 
 Taussig, Michael. 2011. _I Swear I Saw This : Drawings in Fieldwork Notebooks, Namely My Own_. Chicago: University of Chicago Press.

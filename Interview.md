@@ -24,37 +24,37 @@ Cross, William E, and Anne Galletta. “The Semi-Structured Interview as a Reper
 
 ### Examples of Interviews
 
-[Live Art Scotland Interview Archive](https://liveartscotland.org/index.php/las-interviews/)
+**[Live Art Scotland Interview Archive](https://liveartscotland.org/index.php/las-interviews/)**
 
 The [LAS Interview Collection](https://liveartscotland.org/index.php/las-interviews/#interviews) holds a wide range of freely-accessible interviews with artists and practitioners undertaken for the Live Art in Scotland project. 
 
 [https://liveartscotland.org/index.php/las-interviews/](https://liveartscotland.org/index.php/las-interviews/)
 
-Scottish Poetry Library
+**Scottish Poetry Library**
 
 Audio archives: [https://www.scottishpoetrylibrary.org.uk/library/online-catalogue/](https://www.scottishpoetrylibrary.org.uk/library/online-catalogue/)
 
 ### Some Reasons **not** to Interview...
 
-Be aware that 'interviewing' is not automatically an ethnographic approach to fieldwork. You do not have to interview. Creating fieldnotes involves using a range of techniques.
+Be aware that 'interviewing' is not automatically an ethnographic approach to [[fieldwork]]. You do not have to interview. Creating [[fieldnotes]] involves using a range of techniques.
 
-Ethnography is a comprehensive research method involving immersive observation. While it often includes interviews, several key aspects distinguish it from a simple interview
+[[Ethnography]] is a comprehensive research method involving immersive observation. While it often includes interviews, several key aspects distinguish it from a simple interview
 
 Long-term Immersion: Ethnography normally involves spending a lot of time within a community (the field) to understand their way of life, practices, and beliefs.
 
-Participant Observation: Ethnographers engage in the daily activities of the group being studied to gather in-depth insights that interviews and statistical data (quantitative research) cannot provide.
+[[Participant Observation]]: Ethnographers engage in the daily activities of the group being studied to gather in-depth insights that interviews and statistical data (quantitative research) cannot provide.
 
 Holistic Perspective: Ethnography seeks to understand the context of behaviours and practices within the wider cultural, social, and environmental framework
 
-Reflexivity: Ethnographers reflect on their own background and its influence on their perspective and findings. Their fieldnotes and ethnographic writings are metacognitive.
+Reflexivity: Ethnographers reflect on their own background and its influence on their perspective and findings. Their [[fieldnotes]] and ethnographic writings are metacognitive.
 
 Thick Description: Detailed, descriptive accounts of findings are used to convey the richness and complexity of the studied culture
 
-While interviews can be a part of your fieldwork, ethnography itself is a broader, more immersive study.
+While interviews can be a part of your [[fieldwork]], [[ethnography]] itself is a broader, more immersive study.
 
-To gain insight into why ethnographic fieldwork is a sensuous, immersive study listen to: Wisdom from the Edge: Writing Ethnography in Turbulent Times With Paul Stoller, This Anthro Life, Nov. 1, 2023
+To gain insight into why ethnographic fieldwork is a sensuous, immersive study listen to: _Wisdom from the Edge: Writing Ethnography in Turbulent Times With Paul Stoller, This Anthro Life_, Nov. 1, 2023
 
-https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/
+[https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/](https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/)
 
 
 **References:**

@@ -1,8 +1,8 @@
 > 'Dialogue is the backbone of ethnography. While anthropologists make use of a variety of techniques to elicit and record data, the interview is by far the most important.'  (Monaghan et al. 2000)
 
-**### Interviews and [Informed Consent]**
+### Interviews and [[Informed Consent]]
 
-If you deliberately set out to record a subject ('interiew') you need to carefully design this as part of your Fieldwork Design. You must gain [informed consent] if you interview.
+If you deliberately set out to record a subject ('interiew') you need to carefully design this as part of your Fieldwork Design. You must gain [[informed consent]] if you interview.
 
 You need to decide if the interview is:
 
@@ -12,17 +12,17 @@ You need to decide if the interview is:
 
 Flexibility is important here. Ethnographic research questions and approaches should evolve based on interactions with and observations of your field, rather than from a fixed set of questions (as in contentional interviews).
 
-Ethically, you must proceed with [informed consent] to ensure that you have the permission to record the subject with GDPR law.
+Ethically, you must proceed with [[informed consent]] to ensure that you have the permission to record the subject with GDPR law.
 
-You need to gain [informed consent] before you interview.
+You need to gain [[informed consent]] before you interview.
 
-**### Semi-Structured Interviews**
+### Semi-Structured Interviews
 
 The Semi-Structured Interview is a commonly used technique in Ethnography. If you intend to conduct an interview, it would be advisible to adopt this technique. Read this paper if you are considering interviewing: ➡️
 
 Cross, William E, and Anne Galletta. “The Semi-Structured Interview as a Repertoire of Possibilities.” In Mastering the Semi-Structured Interview and Beyond, 45-. NYU Press, 2013. https://doi.org/10.18574/nyu/9780814732939.003.0003.
 
-**### Examples of Interviews**
+### Examples of Interviews
 
 [Live Art Scotland Interview Archive](https://liveartscotland.org/index.php/las-interviews/)
 
@@ -32,9 +32,9 @@ The [LAS Interview Collection](https://liveartscotland.org/index.php/las-intervi
 
 Scottish Poetry Library
 
-Audio archives: https://www.scottishpoetrylibrary.org.uk/library/online-catalogue/
+Audio archives: [https://www.scottishpoetrylibrary.org.uk/library/online-catalogue/](https://www.scottishpoetrylibrary.org.uk/library/online-catalogue/)
 
-**### Some Reasons **not** to Interview**
+### Some Reasons **not** to Interview...
 
 Be aware that 'interviewing' is not automatically an ethnographic approach to fieldwork. You do not have to interview. Creating fieldnotes involves using a range of techniques.
 
@@ -56,8 +56,11 @@ To gain insight into why ethnographic fieldwork is a sensuous, immersive study l
 
 https://www.thisanthrolife.org/wisdom-from-the-edge-writing-ethnography-in-turbulent-times-with-paul-stoller/
 
-See also: Stoller, Paul. “Imaging Knowledge: ARTFUL VISION IN SLOW RESEARCH.” In Wisdom from the Edge, 29–43. Ithaca, NY: Cornell University Press, 2023. https://doi.org/10.1515/9781501770883-005
 
-References:
+**References:**
+
+Cross, William E, and Anne Galletta. “The Semi-Structured Interview as a Repertoire of Possibilities.” In Mastering the Semi-Structured Interview and Beyond, 45-. NYU Press, 2013. https://doi.org/10.18574/nyu/9780814732939.003.0003.
 
 Monaghan, John, and Peter Just. 2000. ‘A Dispute in Donggo: Fieldwork and Ethnography’. In Social and Cultural Anthropology. United Kingdom: Oxford University Press. https://doi.org/10.1093/actrade/9780192853462.003.0002.
+
+Stoller, Paul. “Imaging Knowledge: ARTFUL VISION IN SLOW RESEARCH.” In Wisdom from the Edge, 29–43. Ithaca, NY: Cornell University Press, 2023. https://doi.org/10.1515/9781501770883-005

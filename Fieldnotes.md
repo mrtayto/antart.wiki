@@ -71,7 +71,9 @@ Some Dialogue and Interaction:
 
 Some Context and Background:
 
-"The concourse sits between the Airport and the Tram stop. The space is filled with huge sculpture letters spelling EDINBURGH."
+"The concourse sits between the Airport and the Tram stop. The space is filled with huge sculpture letters spelling '[EDINBURGH](https://flic.kr/p/2qDtwYt)'.
+
+
 ***
 
 This is a _**very**_ basic fieldnote but it captures something of a moment spent in the field (this site ///laying.calls.cried)

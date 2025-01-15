@@ -1,6 +1,6 @@
 "Informed consent lies at the core of ethical principle and practice in Western biomedical and social and behavioral science. [...] It is no longer possible for anthropologists to resist or oppose the concept of informed consent in research, as their research is subject to ethical scrutiny by their peers from outside the discipline and profession. The AAA code of ethics acknowledged in 1998 that, “It is the quality of the consent, not the format, that is relevant. Further, it is understood that the informed consent process is dynamic and continuous; the process should be initiated in the project design and continue through implementation by way of dialogue and negotiation with those studied” (AAA CoE 1998, 3.4)."
 
-Handbook of Methods in Cultural Anthropology, edited by H. Russell Bernard, and Clarence C. Gravlee, Rowman & Littlefield Publishers, Incorporated, 2014. [http://ebookcentral.proquest.com/lib/ed/detail.action?docID=1734036](http://ebookcentral.proquest.com/lib/ed/detail.action?docID=1734036).
+Fluehr-Lobban, Carolyn. 'CHAPTER 4 Ethics' in Handbook of Methods in Cultural Anthropology, edited by H. Russell Bernard, and Clarence C. Gravlee, Rowman & Littlefield Publishers, Incorporated, 2014. ProQuest Ebook Central, [http://ebookcentral.proquest.com/lib/ed/detail.action?docID=1734036](http://ebookcentral.proquest.com/lib/ed/detail.action?docID=1734036).
 
 ## **Informed Consent and GDPR Law**
 

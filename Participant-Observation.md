@@ -9,3 +9,5 @@ References:
 Monaghan, John, and Peter Just. 2000. ‘A Dispute in Donggo: Fieldwork and Ethnography’. In Social and Cultural Anthropology. United Kingdom: Oxford University Press. https://doi.org/10.1093/actrade/9780192853462.003.0002.
 
 Paterson, B. L., Bottorff, J. L., & Hewat, R. (2003). Blending Observational Methods: Possibilities, Strategies, and Challenges. International Journal of Qualitative Methods, 2(1), 29-38. https://doi.org/10.1177/160940690300200103
+
+Musante, Kathleen. 'Participant Observation', in Handbook of Methods in Cultural Anthropology, edited by H. Russell Bernard, and Clarence C. Gravlee, Rowman & Littlefield Publishers, Incorporated, 2014. ProQuest Ebook Central, http://ebookcentral.proquest.com/lib/ed/detail.action?docID=1734036. [https://ebookcentral.proquest.com/lib/ed/reader.action?docID=1734036&ppg=260](https://ebookcentral.proquest.com/lib/ed/reader.action?docID=1734036&ppg=260)

@@ -3,9 +3,9 @@
 Fusch, P. I., Fusch, G. E., & Ness, L. R. (2017). How to Conduct a Mini-Ethnographic Case Study: A Guide for Novice Researchers. The Qualitative Report, 22(3), 923-941. https://doi.org/10.46743/2160-3715/2017.2580
 
 
-   Definition Box: Ethnography
+>   Definition Box: Ethnography
 
-    Assessment and analysis of ideas, norms symbols and values of local social settings and groups within wider social contexts.
+>   Assessment and analysis of ideas, norms symbols and values of local social settings and groups within wider social contexts.
     Focuses on methods and the quality and quantity of data and data collection.
     Acceptance that theories exist and use these to direct the research.
     Approach the field with an open mind.

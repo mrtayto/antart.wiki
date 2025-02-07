@@ -7,6 +7,8 @@ Patchwork ethnography acknowledges the impact of neoliberal university condition
 ***
 
 
+Cornet, C. and Blumenfield, T. (Eds.). _Doing Fieldwork in China... with Kids!_ Singapore: Nias Press, 2016.
+
 Günel, Gökçe, Saiba Varma, and Chika Watanabe. 2020. “A Manifesto for Patchwork Ethnography.” Member Voices, Fieldsights, June 9, 2020. https://culanth.org/fieldsights/a-manifesto-for-patchwork-ethnography
 
 Günel, Gökçe, and Chika Watanabe. “Patchwork Ethnography.” American Ethnologist 51, no. 1 (2024): 131–39. Open Access PDF https://anthrosource-onlinelibrary-wiley-com.eux.idm.oclc.org/doi/10.1111/amet.13243

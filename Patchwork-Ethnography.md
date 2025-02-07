@@ -4,4 +4,9 @@ Günel and Watanabe (2024) argue that long-term, uninterrupted fieldwork is incr
 
 Patchwork ethnography acknowledges the impact of neoliberal university conditions and advocates for more inclusive research methods that accommodate varied life circumstances. By questioning entrenched fieldwork norms, Günel and Watanabe aim to expand who can be a theorist and foster innovative knowledge production. Günel and Watanabe invite further discussion on balancing methodological rigor with researchers’ personal realities and intersecting responsibilities.
 
-See: Günel, Gökçe, and Chika Watanabe. “Patchwork Ethnography.” American Ethnologist 51, no. 1 (2024): 131–39. https://doi.org/10.1111/amet.13243.
+***
+
+
+Günel, Gökçe, and Chika Watanabe. “Patchwork Ethnography.” American Ethnologist 51, no. 1 (2024): 131–39. https://doi.org/10.1111/amet.13243.
+
+Günel, Gökçe, Chika Watanabe, Kat Jungnickel, and Rebecca Coleman. “Everything Is Patchwork! A Conversation about Methodological Experimentation with Patchwork Ethnography.” Australian Feminist Studies 38, no. 115–116 (2023): 211–29. https://doi.org/10.1080/08164649.2024.2372622

@@ -1,8 +1,8 @@
-Patchwork ethnography, is a methodology addressing the need for adaptable anthropological research in the face of modern challenges like familial duties, precarity, and COVID-19. 
+Patchwork [[ethnography]], is a methodology addressing the need for adaptable anthropological research in the face of modern challenges like familial duties, precarity, and COVID-19. 
 
-Günel and Watanabe (2024) argue that long-term, uninterrupted fieldwork is increasingly impractical and exclusive, urging a rethinking of traditional methods to accommodate diverse researchers. They highlight the importance of integrating personal and professional responsibilities into ethnographic practices, drawing from feminist and queer methodologies, and fostering a relational approach to researchers' identities. 
+Günel and Watanabe (2024) argue that long-term, uninterrupted [[fieldwork]] is increasingly impractical and exclusive, urging a rethinking of traditional methods to accommodate diverse researchers. They highlight the importance of integrating personal and professional responsibilities into ethnographic practices, drawing from feminist and queer methodologies, and fostering a relational approach to researchers' identities. 
 
-Patchwork ethnography acknowledges the impact of neoliberal university conditions and advocates for more inclusive research methods that accommodate varied life circumstances. By questioning entrenched fieldwork norms, Günel and Watanabe aim to expand who can be a theorist and foster innovative knowledge production. Günel and Watanabe invite further discussion on balancing methodological rigor with researchers’ personal realities and intersecting responsibilities.
+Patchwork ethnography acknowledges the impact of neoliberal university conditions and advocates for more inclusive research methods that accommodate varied life circumstances. By questioning entrenched [[fieldwork]] norms, Günel and Watanabe aim to expand who can be a theorist and foster innovative knowledge production. Günel and Watanabe invite further discussion on balancing methodological rigor with researchers’ personal realities and intersecting responsibilities.
 
 ***
 

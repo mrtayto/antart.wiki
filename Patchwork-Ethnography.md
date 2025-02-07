@@ -12,3 +12,6 @@ Günel, Gökçe, and Chika Watanabe. “Patchwork Ethnography.” American Ethno
 Günel, Gökçe, Chika Watanabe, Kat Jungnickel, and Rebecca Coleman. “Everything Is Patchwork! A Conversation about Methodological Experimentation with Patchwork Ethnography.” Australian Feminist Studies 38, no. 115–116 (2023): 211–29. Open Access PDF https://doi.org/10.1080/08164649.2024.2372622
 
 Alava, Henni, and Megan Robertson. “Family, Failure and Fatigue in the Field: A Patchwork of Omissions.” African Journal of Gender and Religion 28, no. 1 (2022): 98–107. Open Access PDF https://doi.org/10.36615/ajgr.v28i1.1353.
+
+Vainio, Anna, and Mark Pendleton. “Fieldwork from Home?: COVID-19 and the Patchwork Future of Japan-Based Fieldwork Pedagogies.” Japanese Studies 43, no. 3 (2023): 251–70. https://doi.org/10.1080/10371397.2023.2267023
+

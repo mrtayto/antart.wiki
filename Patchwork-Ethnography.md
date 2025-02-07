@@ -13,5 +13,5 @@ Günel, Gökçe, Chika Watanabe, Kat Jungnickel, and Rebecca Coleman. “Everyth
 
 Alava, Henni, and Megan Robertson. “Family, Failure and Fatigue in the Field: A Patchwork of Omissions.” African Journal of Gender and Religion 28, no. 1 (2022): 98–107. Open Access PDF https://doi.org/10.36615/ajgr.v28i1.1353.
 
-Vainio, Anna, and Mark Pendleton. “Fieldwork from Home?: COVID-19 and the Patchwork Future of Japan-Based Fieldwork Pedagogies.” Japanese Studies 43, no. 3 (2023): 251–70. Open Access PDF [Open Access PDF](https://doi.org/10.1080/10371397.2023.2267023)
+Vainio, Anna, and Mark Pendleton. “Fieldwork from Home?: COVID-19 and the Patchwork Future of Japan-Based Fieldwork Pedagogies.” Japanese Studies 43, no. 3 (2023): 251–70. Open Access PDF https://doi.org/10.1080/10371397.2023.2267023
 

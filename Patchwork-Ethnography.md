@@ -9,4 +9,4 @@ Patchwork ethnography acknowledges the impact of neoliberal university condition
 
 Günel, Gökçe, and Chika Watanabe. “Patchwork Ethnography.” American Ethnologist 51, no. 1 (2024): 131–39. https://doi.org/10.1111/amet.13243.
 
-Günel, Gökçe, Chika Watanabe, Kat Jungnickel, and Rebecca Coleman. “Everything Is Patchwork! A Conversation about Methodological Experimentation with Patchwork Ethnography.” Australian Feminist Studies 38, no. 115–116 (2023): 211–29. https://doi.org/10.1080/08164649.2024.2372622
+Günel, Gökçe, Chika Watanabe, Kat Jungnickel, and Rebecca Coleman. “Everything Is Patchwork! A Conversation about Methodological Experimentation with Patchwork Ethnography.” Australian Feminist Studies 38, no. 115–116 (2023): 211–29. Open Access PDF https://doi.org/10.1080/08164649.2024.2372622

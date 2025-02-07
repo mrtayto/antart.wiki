@@ -2,6 +2,6 @@ Patchwork ethnography, is a methodology addressing the need for adaptable anthro
 
 Günel and Watanabe (2024) argue that long-term, uninterrupted fieldwork is increasingly impractical and exclusive, urging a rethinking of traditional methods to accommodate diverse researchers. They highlight the importance of integrating personal and professional responsibilities into ethnographic practices, drawing from feminist and queer methodologies, and fostering a relational approach to researchers' identities. 
 
-Patchwork ethnography acknowledges the impact of neoliberal university conditions and advocates for more inclusive research methods that accommodate varied life circumstances. By questioning entrenched fieldwork norms, the paper aims to expand who can be a theorist and foster innovative knowledge production. The authors invite further discussion on balancing methodological rigor with researchers’ personal realities and intersecting responsibilities.
+Patchwork ethnography acknowledges the impact of neoliberal university conditions and advocates for more inclusive research methods that accommodate varied life circumstances. By questioning entrenched fieldwork norms, Günel and Watanabe aim to expand who can be a theorist and foster innovative knowledge production. Günel and Watanabe invite further discussion on balancing methodological rigor with researchers’ personal realities and intersecting responsibilities.
 
 See: Günel, Gökçe, and Chika Watanabe. “Patchwork Ethnography.” American Ethnologist 51, no. 1 (2024): 131–39. https://doi.org/10.1111/amet.13243.

@@ -1,4 +1,4 @@
-Patchwork [[ethnography]], is a methodology addressing the need for adaptable anthropological research in the face of modern challenges like familial duties, precarity, and COVID-19. 
+Originating in 2020, Patchwork [[ethnography]], is a methodology addressing the need for adaptable anthropological research in the face of modern challenges like familial duties, precarity, and COVID-19. 
 
 Günel and Watanabe (2024) argue that long-term, uninterrupted [[fieldwork]] is increasingly impractical and exclusive, urging a rethinking of traditional methods to accommodate diverse researchers. They highlight the importance of integrating personal and professional responsibilities into ethnographic practices, drawing from feminist and queer methodologies, and fostering a relational approach to researchers' identities. 
 

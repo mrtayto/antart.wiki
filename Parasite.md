@@ -11,3 +11,5 @@ Dawsey, Jill, Ken Ehrlich, and Brandon LaBelle. “The Site-Specificity of Every
 
 Serres, Michel. The Parasite. Translated by Lawrence R. Schehr. 1st University of Minnesota Press ed. Minneapolis ; University of Minnesota Press, 2007.
 
+Triangular Relations: Michel Serres on Parasites, Angels, Quasi-Objects, and the Virtual - Book Chapter in Pyyhtinen, Olli, in The Palgrave Handbook of Relational Sociology, edited by Dépelteau, François, Cham, Springer International Publishing, 2018, 161 - 182 [[text](url)](https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/citation/56047459360002466?auth=SAML)
+

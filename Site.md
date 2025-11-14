@@ -8,6 +8,9 @@ Site is to art what [[field]] is to ethnography.
 
 According most anthropologists, works of art have a host - a culture, or co-constituting [[system of action]], in which they 'act'. Most social/cultural anthropologists would contest the very possiblity of art being free of site or host.
 
+"Site" is how the discipline of contemporary art describes the environment, or milieu, in which action is situated.
+This means that, like a [[field]], a site [is a designed object...](https://github.com/mrtayto/antart/wiki/Field-as-designed-object)
+
 ### Site-specificity in Art
 
 In art, site-specificity is often associated with post-minimalist art (1960s-). 

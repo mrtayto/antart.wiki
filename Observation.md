@@ -7,9 +7,9 @@ Observation of:
 
 is recorded in [[Fieldnotes]]
 
-`One of the most significant transformations in the last hundred years in Western epistemologies has been the general abandonment of the idea of an external observer observing the world without being involved in its processes. This has contributed to a profound rethinking of the categories and methods of research.`
+_One of the most significant transformations in the last hundred years in Western epistemologies has been the general abandonment of the idea of an external observer observing the world without being involved in its processes. This has contributed to a profound rethinking of the categories and methods of research._
 
-Lury, Celia. Problem Spaces : How and Why Methodology Matters, Polity Press, 2021. p65.[ProQuest Ebook Central](http://ebookcentral.proquest.com/lib/ed/detail.action?docID=6396368.)
+Lury, Celia. _Problem Spaces : How and Why Methodology Matters_, Polity Press, 2021, p65.[ProQuest Ebook Central](http://ebookcentral.proquest.com/lib/ed/detail.action?docID=6396368.)
 
 References:
 

@@ -5,3 +5,5 @@ The agential anthropological argument, made here by Gell, that art is a system o
  {Gell, 1998: 6}
 
 [[Gell, A. (1998). Art and Agency An Anthropological Theory.]] Oxford University Press, Incorporated, 1998. _ProQuest Ebook Central_, http://ebookcentral.proquest.com/lib/ed/detail.action?docID=5746790.
+
+See also [[situated action]]

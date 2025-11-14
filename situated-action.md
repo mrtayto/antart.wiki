@@ -4,7 +4,7 @@ Lucy Suchman _Plans and Situated Actions: The Problem of Human-Machine Communica
 
 (Suchman, 2006: 70)
 
-Situating action: infrastructure, field of action, frame, milieu 
+**Situating action: infrastructure, field of action, frame, milieu **
 
 To be effective, an algorithm must relate to a particular infrastructure, field of action, frame or milieu (e.g. a house + someone or something to "paint my house", tools and materials to paint with, etc.) and datasets to work with (e.g. examples of houses, examples of how to [^1] paint houses, examples of painting tools, etc.) 
 

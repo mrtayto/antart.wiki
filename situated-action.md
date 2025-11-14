@@ -11,3 +11,5 @@ Drawing from ethnomethodology and her empirical studies of interactions between 
 To be effective, an algorithm must relate to a particular infrastructure, field of action, frame or milieu (e.g. a house + someone or something to "paint my house", tools and materials to paint with, etc.) and datasets to work with (e.g. examples of houses, examples of how to  paint houses, examples of painting tools, etc.) 
 
 For example, if the specified milieu and its correlated datasets is not available to an algorithm, it will not produce the desired effects. An effective algorithm therefore is not only a set of descriptions or formal instructions, it must also be a form of '[[situated action]]' (Suchman, 2006: 69-84) specifically related to a particular context.
+
+See also: See also [[system of action]]

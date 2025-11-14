@@ -4,6 +4,9 @@ Field has two meanings:
 
 2. It refers to the [[site]] that an anthropologist choses to locate themselves in when they conduct [[fieldwork]]. A [[field]], in the ethnographic sense, is similar to what artists call a [[site]]. A field location, or [[site]], can be online or offline, or both (mixed reality).
 
+"Field" is how the discipline of anthropology describes the environment, or milieu, in which action is situated.
+This means that, like a site, a [field is a designed object...](https://github.com/mrtayto/antart/wiki/Field-as-designed-object)
+
 ***
 
 > Today anthropologists conduct [fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork). in settings that are as unexotic as television stations in city centres, magistrate’s courts in small towns, corporate boardrooms, and church congregations in middle-class suburbs. (Monaghan et al. 2000)

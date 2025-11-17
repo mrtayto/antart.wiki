@@ -18,4 +18,4 @@ To enable this, we will work with playing cards that represent established compo
 
 Suits of cards provide specific examples that stand-in for art and anthropological research methods.
 
-[jootsing cards]]
+See: [Joosting Repo of AntArt Methods](https://zenodo.org/records/17633487)

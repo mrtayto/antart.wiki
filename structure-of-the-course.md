@@ -7,7 +7,7 @@ You will participate in practices and approaches that combine artistic and anthr
 
 You will learn how to design an [Atelier](https://github.com/mrtayto/antart/wiki/Atelier-Project) - an innovative research project that is informed by anthropological research and contemporary artistic practice.
 
-**Part One | [Atelier Project]** (https://github.com/mrtayto/antart/wiki/Atelier-Project)
+**Part One** | [**Atelier Project**](https://github.com/mrtayto/antart/wiki/Atelier-Project)
 
 The first part of this course will introduce you to:
 

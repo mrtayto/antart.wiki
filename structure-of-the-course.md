@@ -19,9 +19,11 @@ The first part of this course will introduce you to:
 
 Classes will present a range of approaches to research design that are shared by artists and anthropologists including:
 
-    [site](https://github.com/mrtayto/antart/wiki/Site)-specificity and [fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork)
-    [ethnography](https://github.com/mrtayto/antart/wiki/Ethnography) and visual and sensory methods
-    [fieldnotes](https://github.com/mrtayto/antart/wiki/Fieldnotes) and [fieldnote devices,](https://github.com/mrtayto/antart/wiki/Fieldnote-Devices) sketchbooks
+[site](https://github.com/mrtayto/antart/wiki/Site)-specificity and [fieldwork](https://github.com/mrtayto/antart/wiki/Fieldwork)
+
+[ethnography](https://github.com/mrtayto/antart/wiki/Ethnography) and visual and sensory methods
+
+[fieldnotes](https://github.com/mrtayto/antart/wiki/Fieldnotes) and [fieldnote devices](https://github.com/mrtayto/antart/wiki/Fieldnote-Devices) sketchbooks
 
 These approaches provide a primer to support your own [mini-ethnography](https://github.com/mrtayto/antart/wiki/Mini%E2%80%90ethnography) of a 3x3m [field](https://github.com/mrtayto/antart/wiki/Field)/[site](https://github.com/mrtayto/antart/wiki/Site) in Edinburgh > identified using https://what3words.com/
 

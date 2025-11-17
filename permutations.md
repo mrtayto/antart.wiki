@@ -4,4 +4,4 @@ Lamont, Peter. “Problems with the Mapping of Magic Tricks”. _Frontiers in Ps
 
 This insight applies equally to assembling, or [micro-compiling](https://github.com/mrtayto/antart/wiki/micro-compiling) cards into inventive research methods. The permutations in each hand is 24. In the test deck we are using, the total number of permutations is not '(literally) countless’, but it is enormous. There are 76,032 permutations>
 
- 11 × 6 × 6 × 8 × 4! = 11 × 6 × 6 × 8 × 24 = 76,032 
+11 × 6 × 6 × 8 × 4! = 11 × 6 × 6 × 8 × 24 = 76,032

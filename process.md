@@ -1,4 +1,4 @@
-'process requires another kind of imaginativeness, or “[[creative cognition]],” which does not necessarily consist in propositional, symbolically representable knowledge at all; it is more of a skill, **a knowing of how rather than of what** (Varela et al. 147–48).'
+'process requires another kind of imaginativeness, or “creative cognition,” which does not necessarily consist in propositional, symbolically representable knowledge at all; it is more of a skill, **a knowing of how rather than of what** (Varela et al. 147–48).'
 
 {Varis, 2022: 261} 
 

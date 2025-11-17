@@ -11,3 +11,11 @@ Jootsing shows that any complex system can be "tricked" into producing a result 
 Art is a complex system. Research is a complex system. Anthropology is the study of complex human systems.
 
 Jootsing has important implications for how we think about interdisciplinary research design in general, and, specifically it impacts upon how you will to design fieldwork for an [[Atelier Project]].
+
+A [jootsing](https://github.com/mrtayto/antart/wiki/jootsing) approach requires that we understand the system before we attempt to "jump outside of it".
+
+To enable this, we will work with playing cards that represent established components of existing research systems.
+
+Suits of cards provide specific examples that stand-in for art and anthropological research methods.
+
+[jootsing cards]]

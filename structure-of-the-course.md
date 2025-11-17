@@ -87,3 +87,5 @@ Remember that this course is concerned with practice-as-research. What you learn
 
 
 [Attribution-NonCommercial-ShareAlike 4.0 International Neil Mulholland 2025-26](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+https://doi.org/10.5281/zenodo.17632743

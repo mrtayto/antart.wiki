@@ -1,3 +1,7 @@
+> Reports by those who considered themselves firsthand observers were quickly published-sometimes, in installments as soon as they arrived in Europe, and other times, simultaneously in two or three languages. That information was picked up by scholars, mostly comfortably ensconced academicians, who analyzed it and shared it with other colleagues, who thereupon provided interpretations for the European reading public, which never seemed to learn enough about the "other" parts of the world.
+
+Flaherty, Gloria. "The Performing Artist as the Shaman of Higher Civilization." MLN 103, no. 3 (1988): 527
+
 **What is Fieldwork?**
 
 > '... fieldwork is an important component of qualitative work as the researcher becomes immersed in the culture being studied.' (Holloway et al., 2010). (Fusch et. al. 2017: 924)

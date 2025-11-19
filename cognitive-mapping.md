@@ -1,0 +1,3 @@
+> An aesthetic of cognitive mapping----a pedagogical political culture which seeks to endow the individual subject with some new heightened sense of its place in the global system...
+
+{Jameson, 1984: 92}

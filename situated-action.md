@@ -1,3 +1,9 @@
+> According to the SA ['situated action'] view, when a blind man first begins to use a cane, when a person is first learning how to drive, or when a person first interacts with a particular software application, they have conscious and direct representations of the equipment they are working with. Once these learning tasks are mastered, the equipment "disappears." Proponents of SA would argue that, at this point, the relevant aspects of the situation are no longer in the user's head but in the interaction with the situation. The user is no longer consciously solving a problem or planning: He or she is "simply" doing.
+
+Vera, Alonso H., and Herbert A. Simon. "Situated Action: A Symbolic Interpretation." Cognitive science 17, no. 1 (1993): p11. [https://doi.org/10.1207/s15516709cog1701_2](url)
+
+----
+
 Lucy Suchman _Plans and Situated Actions: The Problem of Human-Machine Communication_ (2006), critiques the notion that human action is primarily the execution of preconceived plans. 
 
 Drawing from ethnomethodology and her empirical studies of interactions between humans and machines, Suchman argued effectively that every action is situated within a specific context and that plans are more like resources that provide a framework for action rather than strict scripts to be followed:

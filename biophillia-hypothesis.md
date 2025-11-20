@@ -1,0 +1,3 @@
+> 'The core idea is quite straightforward. Because we are presumed to be genetically predisposed to emotionally affiliate with living kinds and processes, it is in our own interest to preserve them. If not, we could become deprived of an important source of positive human emotions, fulfilment and happiness.' 
+
+Joye, Yannick, and Andreas De Block. "'Nature and I Are Two': A Critical Examination of the Biophilia Hypothesis." Environmental values 20, no. 2 (2011): p190. [https://doi.org/10.3197/096327111X12997574391724](url).

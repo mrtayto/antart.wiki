@@ -1,0 +1,3 @@
+> For Ryle, thin description was an unadorned, first- order account of behavior, one that could be recorded just as well by a camera as by a human agent. Thick description, by contrast, added many layers of human significance, including attributions of intention, emotion, cognition, and depth, as well as cultural context and display — all those affective and aesthetic qualities that literary critics look for in texts.
+
+Love, Heather. "Close Reading and Thin Description." Public culture 25, no. 3 (2013): 403. [https://doi.org/10.1215/08992363-2144688](url)](https://doi.org/10.1215/08992363-2144688)

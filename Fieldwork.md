@@ -1,6 +1,6 @@
 > Reports by those who considered themselves firsthand observers were quickly published-sometimes, in installments as soon as they arrived in Europe, and other times, simultaneously in two or three languages. That information was picked up by scholars, mostly comfortably ensconced academicians, who analyzed it and shared it with other colleagues, who thereupon provided interpretations for the European reading public, which never seemed to learn enough about the "other" parts of the world.
 
-Flaherty, Gloria. "The Performing Artist as the Shaman of Higher Civilization." MLN 103, no. 3 (1988): 527
+(Flaherty, 1988: 527)
 
 **What is Fieldwork?**
 
@@ -28,6 +28,8 @@ References:
 Eriksen, Thomas Hylland. Small Places, Large Issues : An Introduction to Social and Cultural Anthropology, Pluto Press, 2015. ProQuest Ebook Central, http://ebookcentral.proquest.com/lib/ed/detail.action?docID=3440450.
 
 Fusch, P. I., Fusch, G. E., & Ness, L. R. (2017). How to Conduct a Mini-Ethnographic Case Study: A Guide for Novice Researchers. The Qualitative Report, 22(3), 923-941. https://doi.org/10.46743/2160-3715/2017.2580
+
+Flaherty, Gloria. "The Performing Artist as the Shaman of Higher Civilization." MLN 103, no. 3 (1988): 527
 
 Monaghan, John, and Peter Just. 2000. ‘A Dispute in Donggo: Fieldwork and Ethnography’. In Social and Cultural Anthropology. United Kingdom: Oxford University Press. https://doi.org/10.1093/actrade/9780192853462.003.0002.
 

@@ -1,3 +1,5 @@
+Ethnography turns what you experience in the field into research data by the act of writing fieldnotes. Descriptive writing is therefore a central part of ethnographic method. By writing things down, you turn brief, passing events into lasting records that you and others can return to later.
+
 > 'Ethnography is “the description and interpretation of a culture or social group” (Holloway et al., 2010, p. 76); it is an in-depth study of a culture and studies everyday behavior of participants.' (Fusch et. al. 2017: 924)
 
 Fusch, P. I., Fusch, G. E., & Ness, L. R. (2017). How to Conduct a Mini-Ethnographic Case Study: A Guide for Novice Researchers. The Qualitative Report, 22(3), 923-941. https://doi.org/10.46743/2160-3715/2017.2580

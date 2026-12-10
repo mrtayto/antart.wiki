@@ -29,6 +29,65 @@ The specificity of site extends to art destined for the gallery or museum. Galle
 
 To understand how works of art relate to their site, it's important to engage with parasite theory, in particular The [[Parasite]] by Michel Serres (1980/2007).
 
+<div class="mermaid">
+flowchart TD
+    %% Define Styles
+    classDef historical fill:#f9f9f9,stroke:#333,stroke-width:2px;
+    classDef modern fill:#e1f5fe,stroke:#0277bd,stroke-width:2px;
+    classDef theory fill:#fff9c4,stroke:#fbc02d,stroke-width:2px;
+    classDef quote fill:#ffffff,stroke:#999,stroke-width:1px,font-size:11px,font-style:italic;
+
+    Root["<b>Site-Specificity in Art</b><br/>Art created for a particular location/host.<br/>If removed, the work may cease to be art."]:::historical
+
+    subgraph History["Historical Context"]
+        direction TB
+        Premodern["<b>Premodern Art</b><br/>Almost always site-specific (e.g., Renaissance altarpieces).<br/>Modernisation narrative = art gaining freedom from site.<br/>(Smithers 2016: 25)"]:::historical
+        PostMinimal["<b>Post-Minimalism (1960s-)</b><br/>Emerges as critical reaction to 'one place after another'.<br/>Resists market forces & the 'white cube' gallery.<br/>(Demos 2003: 98)"]:::modern
+    end
+
+    subgraph Gallery["The Gallery as Site"]
+        direction TB
+        Inst["<b>Site-Specific Installations</b><br/>Physical & representational space of the museum<br/>determines meaning and visitor experience.<br/>Functions are susceptible to site contingency.<br/>(Scholte 2022: 96)"]:::modern
+    end
+
+    subgraph Framework["Theoretical Framework"]
+        direction TB
+        Parasite["<b>Parasite Theory</b><br/>Essential for understanding art-site relations.<br/>Based on Michel Serres' concept of the parasite<br/>as irritant/host dynamic.<br/>(Serres 1980/2007)"]:::theory
+    end
+
+    subgraph Conclusion["Core Argument"]
+        direction TB
+        Universal["<b>Site-Specificity is Universal</b><br/>Not unique to post-1960s art, but intrinsic to 'art per se'.<br/>All art acts as a system of action tied to its site.<br/>(Synthesis of Smithers 2016 & Demos 2003)"]:::historical
+    end
+
+    %% Connections
+    Root --> Premodern
+    Root --> PostMinimal
+    Premodern --> Universal
+    PostMinimal --> Universal
+    
+    Root --> Gallery
+    Gallery --> Universal
+    
+    Root --> Parasite
+    Parasite --> Universal
+
+    %% Citation Nodes
+    Cit1["(Smithers 2016: 25)"]:::quote
+    Cit2["(Demos 2003: 98)"]:::quote
+    Cit3["(Scholte 2022: 96)"]:::quote
+    Cit4["(Serres 1980/2007)"]:::quote
+
+    Premodern -.- Cit1
+    PostMinimal -.- Cit2
+    Inst -.- Cit3
+    Parasite -.- Cit4
+
+</div>
+<!-- version tag and integrity hash must be bumped together manually — exact pin, hash valid only for this exact version -->
+<script src="https://cdn.jsdelivr.net/npm/mermaid@12.4.1/dist/mermaid.min.js" integrity="sha384-z0cuOi4jvuyyFKlaE/uufTDT1IuX+FasUgwIYWcQpTQbzihEruzZs4waB7YMxREO" crossorigin="anonymous"></script>
+<script>mermaid.initialize({ startOnLoad: true });</script>
+
 **Resource List:**
 
 [https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=53099009280002466](https://eu01.alma.exlibrisgroup.com/leganto/public/44UOE_INST/lists/49829741990002466?auth=SAML&section=53099009280002466)

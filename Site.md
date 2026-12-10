@@ -29,7 +29,8 @@ The specificity of site extends to art destined for the gallery or museum. Galle
 
 To understand how works of art relate to their site, it's important to engage with parasite theory, in particular The [[Parasite]] by Michel Serres (1980/2007).
 
-<div class="mermaid">
+
+```mermaid
 flowchart TD
     %% Define Styles
     classDef historical fill:#f9f9f9,stroke:#333,stroke-width:2px;
@@ -83,10 +84,7 @@ flowchart TD
     Inst -.- Cit3
     Parasite -.- Cit4
 
-</div>
-<!-- version tag and integrity hash must be bumped together manually — exact pin, hash valid only for this exact version -->
-<script src="https://cdn.jsdelivr.net/npm/mermaid@12.4.1/dist/mermaid.min.js" integrity="sha384-z0cuOi4jvuyyFKlaE/uufTDT1IuX+FasUgwIYWcQpTQbzihEruzZs4waB7YMxREO" crossorigin="anonymous"></script>
-<script>mermaid.initialize({ startOnLoad: true });</script>
+```
 
 **Resource List:**
 

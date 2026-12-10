@@ -110,6 +110,10 @@ Fusch, P. I., Fusch, G. E., & Ness, L. R. (2017). How to Conduct a Mini-Ethnogra
 
 Flaherty, Gloria. "The Performing Artist as the Shaman of Higher Civilization." MLN 103, no. 3 (1988): 527
 
+Jungnickel, Katrina, and Larissa Hjorth. 2014. 'Methodological Entanglements in the Field: Methods, Transitions and Transmissions'. Visual Studies 29 (2): 136–145. [https://doi.org/10.1080/1472586X.2014.887263 open_in_new](https://doi.org/10.1080/1472586X.2014.887263).
+
 Monaghan, John, and Peter Just. 2000. ‘A Dispute in Donggo: Fieldwork and Ethnography’. In Social and Cultural Anthropology. United Kingdom: Oxford University Press. https://doi.org/10.1093/actrade/9780192853462.003.0002.
 
 Sharman, R.L. (2007), Style Matters: Ethnography as Method and Genre. Anthropology and Humanism, 32: 117-129. https://doi-org.eux.idm.oclc.org/10.1525/ahu.2007.32.2.117
+
+Warr, Deborah, Jenny Waycott, Marilys Guillemin, and Susan Cox. 2016. 'Ethical Issues in Visual Research and the Value of Stories from the Field'. In Ethics and Visual Research Methods, edited by D. Warr, J. Waycott, M. Guillemin, and S. Cox, 1–16. United Kingdom: Palgrave Macmillan. [https://doi.org/10.1057/978-1-137-54305-9_1 open_in_new](https://doi.org/10.1057/978-1-137-54305-9_1).

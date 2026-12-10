@@ -16,10 +16,89 @@
 
 > 'Often called – not altogether accurately – ‘[participant observation](https://github.com/mrtayto/antart/wiki/Participant-Observation)’, [ethnography](https://github.com/mrtayto/antart/wiki/Ethnography) is based on the apparently simple idea that in order to understand what people are up to, it is best to [observe](https://github.com/mrtayto/antart/wiki/Observation) them by interacting with them intimately and over an extended period. That is why anthropologists have tended traditionally to spend long periods – sometimes years at a stretch – living in the communities they study, sharing the lives of the people to as great an extent as they can. It is this approach that has defined our discipline and distinguished it from other social sciences.' (Monaghan et. al. 2000)
 
-
 **For a Critique of 'Extended Period in the Field'**
 
 See: [[Patchwork Ethnography]]
+
+```mermaid
+flowchart TD
+    %% Define Styles
+    classDef core fill:#f9f9f9,stroke:#333,stroke-width:2px;
+    classDef ciotti fill:#e1f5fe,stroke:#0277bd,stroke-width:2px;
+    classDef warr fill:#fff9c4,stroke:#fbc02d,stroke-width:2px;
+    classDef monaghan fill:#dcedc8,stroke:#558b2f,stroke-width:2px;
+    classDef citation fill:#ffffff,stroke:#999,stroke-width:1px,font-size:10px,stroke-dasharray: 5 5;
+
+    Root["<b>Concept: FIELDWORK</b><br/>A contested and evolving practice across disciplines"]:::core
+
+    subgraph Monaghan_Just["Traditional Ethnography: Immersion & Depth"]
+        direction TB
+        MJ_Def["<b>Definition:</b><br/>Long-term 'participant observation' living intimately within a community to uncover hidden social meanings.<br/>(Monaghan & Just 1999, p. 1-3)"]:::monaghan
+        MJ_Key["<b>Key Characteristics:</b><br/>- Duration: Years of immersion.<br/>- Serendipity: Discovering unanticipated topics (e.g., the Donggo dispute).<br/>- Context: Revealing the 'real' truth behind superficial events.<br/>(Monaghan & Just 1999, p. 4-6)"]:::monaghan
+        MJ_Crit["<b>Critiques/Limits:</b><br/>- Subjectivity of the observer.<br/>- Risk of 'ethnographic present' (freezing culture in time).<br/>- Ethical dilemmas of non-intervention.<br/>(Monaghan & Just 1999, p. 8-11)"]:::monaghan
+    end
+
+    subgraph Warr_EtAl["Visual Research: Ethics in Practice"]
+        direction TB
+        W_Def["<b>Definition:</b><br/>Research using visual media (photos, video) where ethical issues arise at all stages, requiring 'ethics in practice' beyond formal approval.<br/>(Warr et al. 2016, p. 2-3)"]:::warr
+        W_Key["<b>Key Characteristics:</b><br/>- Dynamic: Responding to unanticipated contingent issues in real-time.<br/>- Relational: Built on trust and 'stories from the field'.<br/>- Complex: Navigating consent, anonymity, and representation.<br/>(Warr et al. 2016, p. 3, 6-7)"]:::warr
+        W_Cat["<b>Six Ethical Categories:</b><br/>Consent, Confidentiality, Minimizing Harm, Fuzzy Boundaries, Authorship, Representation.<br/>(Warr et al. 2016, p. 6-12)"]:::warr
+    end
+
+    subgraph Jungnickel_Hjorth["Inventive Methods: Mess & Entanglement"]
+        direction TB
+        JH_Def["<b>Definition:</b><br/>An interdisciplinary practice blending art and ethnography that embraces 'messiness' and rejects linear, tidy narratives.<br/>(Jungnickel & Hjorth 2014, p. 136-137)"]:::ciotti
+        JH_Key["<b>Key Characteristics:</b><br/>- Entanglement: Methods are not separate tools but entangled with the subject and maker.<br/>- Transmission: Knowledge is shared via games, machines, art, not just text.<br/>- Irritant: Methods should disrupt conventional academic norms.<br/>(Jungnickel & Hjorth 2014, p. 138-142)"]:::ciotti
+        JH_Case["<b>Examples:</b><br/>- Keitai Mizu (Mobile Game).<br/>- Enquiry Machines (Bicycle-powered interview device).<br/>(Jungnickel & Hjorth 2014, p. 140-142)"]:::ciotti
+    end
+
+    subgraph Synthesis["Summary & Synthesis"]
+        direction TB
+        Syn1["<b>From Static to Dynamic:</b><br/>Moving from long-term immersion (Monaghan & Just) to real-time ethical negotiation (Warr et al.) and messy, inventive making (Jungnickel & Hjorth)."]:::core
+        Syn2["<b>From Observer to Participant-Maker:</b><br/>The researcher shifts from an invisible observer (Monaghan & Just) to an active co-creator entangled with participants and materials (Jungnickel & Hjorth; Warr et al.)."]:::core
+        Syn3["<b>From Neat Narrative to Complex Assemblage:</b><br/>Fieldwork is no longer about extracting a linear story but navigating fuzzy boundaries, ethical ambiguities, and multidimensional transmissions."]:::core
+    end
+
+    %% Connections
+    Root --> Monaghan_Just
+    Root --> Warr_EtAl
+    Root --> Jungnickel_Hjorth
+
+    MJ_Def --> MJ_Key
+    MJ_Key --> MJ_Crit
+    
+    W_Def --> W_Key
+    W_Key --> W_Cat
+    
+    JH_Def --> JH_Key
+    JH_Key --> JH_Case
+
+    MJ_Crit --> Syn1
+    W_Cat --> Syn1
+    JH_Case --> Syn1
+    
+    MJ_Key --> Syn2
+    JH_Key --> Syn2
+    W_Key --> Syn2
+    
+    MJ_Crit --> Syn3
+    W_Cat --> Syn3
+    JH_Key --> Syn3
+
+    %% Citations
+    Cit1["<i>Monaghan, J., & Just, P. (1999). Social and Cultural Anthropology: A Very Short Introduction. Oxford University Press.</i>"]:::citation
+    Cit2["<i>Warr, D., Waycott, J., Guillemin, M., & Cox, S. (2016). Ethical Issues in Visual Research and the Value of Stories from the Field. In D. Warr et al. (Eds.), Ethics and Visual Research Methods (pp. 1-16). Palgrave Macmillan.</i>"]:::citation
+    Cit3["<i>Jungnickel, K., & Hjorth, L. (2014). Methodological entanglements in the field: methods, transitions and transmissions. Visual Studies, 29(2), 136-145.</i>"]:::citation
+
+    Monaghan_Just -.- Cit1
+    Warr_EtAl -.- Cit2
+    Jungnickel_Hjorth -.- Cit3
+
+style Synthesis stroke-dasharray:5 5
+style Warr_EtAl stroke-dasharray:5 5
+style Monaghan_Just stroke-dasharray:5 5
+style Jungnickel_Hjorth stroke-dasharray:5 5
+```
 
 ***
 
